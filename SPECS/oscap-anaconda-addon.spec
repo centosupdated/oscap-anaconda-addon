@@ -1,6 +1,6 @@
 Name:           oscap-anaconda-addon
 Version:        0.4
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -13,6 +13,8 @@ URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
 # or via direct git checkout:
 # git clone git://git.fedorahosted.org/oscap-anaconda-addon.git
 Source0:        %{name}-%{version}.tar.gz
+
+Patch0: no_backup_files.patch
 
 BuildArch:      noarch
 BuildRequires:	python2-devel
@@ -31,6 +33,7 @@ content.
 
 %prep
 %setup -q
+%patch0
 
 
 %build
@@ -48,6 +51,9 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README
 
 %changelog
+* Mon Aug 04 2014 Vratislav Podzimek <vpodzime@redhat.com> - 0.4-3
+- Don't distribute backup files
+  Resolves: rhbz#1065906
 * Wed Jan 15 2014 Vratislav Podizmek <vpodzime@redhat.com> - 0.4-2
 - Skip running tests on RHEL builds
   Related: rhbz#1035662
