@@ -1,6 +1,6 @@
 Name:           oscap-anaconda-addon
 Version:        0.7
-Release:        8%{?dist}.1
+Release:        12%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -14,7 +14,7 @@ URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
 # git clone https://github.com/OpenSCAP/oscap-anaconda-addon.git
 Source0:        %{name}-%{version}.tar.gz
 
-Patch0:         oscap-anaconda-centos-paths.patch
+Patch0:         change_ssg_paths.patch
 Patch1:         word_wrap_profile_desc_1236644.patch
 Patch2:         newline_after_addon_section_1238267.patch
 Patch3:         no_profile_handling_1235750.patch
@@ -42,6 +42,24 @@ Patch24:        oscap_info_continue_1255075.patch
 Patch25:        ds_xccdf_ids_hide_1254876.patch
 Patch26:        no_profile_no_data_dir_1254973.patch
 Patch27:        short_root_pw_1263254.patch
+Patch28:        new_method_signature_1288636.patch
+Patch29:        catch_fetch_error_1263239.patch
+Patch30:        noverifyssl_1263257.patch
+Patch31:        just_report_text_mode_1263207.patch
+Patch32:        enforce_rootpw_1238281.patch
+Patch33:        rootpw_fix_gui_1265116.patch
+Patch34:        disable_yum_gpg_1263216.patch
+Patch35:        no_crash_extract_error_1263315.patch
+Patch36:        only_create_file_once_1263315.patch
+Patch37:        scrollable_profiles_view_1263582.patch
+Patch38:        changes_view_scrollable_1263582.patch
+Patch39:        anaconda_settle_1265552.patch
+Patch40:        use_system_category_1269211.patch
+Patch41:        clear_error_info_1349446.patch
+Patch42:        seen_property_fix_1357603.patch
+Patch43:        not_fail_on_invalid_profiles_1365130.patch
+Patch44:        stderr_not_fatal_1360765.patch
+Patch45:        datastream_tailoring_1364929.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -90,6 +108,24 @@ content.
 %patch25 -p1
 %patch26 -p1
 %patch27 -p1
+%patch28 -p1
+%patch29 -p1
+%patch30 -p1
+%patch31 -p1
+%patch32 -p1
+%patch33 -p1
+%patch34 -p1
+%patch35 -p1
+%patch36 -p1
+%patch37 -p1
+%patch38 -p1
+%patch39 -p1
+%patch40 -p1
+%patch41 -p1
+%patch42 -p1
+%patch43 -p1
+%patch44 -p1
+%patch45 -p1
 
 %build
 
@@ -107,8 +143,49 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README
 
 %changelog
-* Mon Dec  7 2015 Karanbir Singh <kbsingh@centos.org> - 0.7-8.el7.centos.1
-- Ensure its checking the centos path ( Brian Stinson )
+* Tue Sep 13 2016 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-12
+- Properly handle tailoring files for datastreams
+  Resolves: rhbz#1364929
+
+* Thu Aug 25 2016 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-11
+- Don't require blank stderr when running the oscap tool
+  Resolves: rhbz#1360765
+- Beware of the invalid profiles
+  Resolves: rhbz#1365130
+- Properly set the seen property for root passwords
+  Resolves: rhbz#1357603
+
+* Thu Jun 30 2016 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-10
+- Clear spoke's info before setting an error
+  Resolves: rhbz#1349446
+
+* Wed Jun  1 2016 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-9
+- Use the System hub category provided by Anaconda
+  Resolves: rhbz#1269211
+- Wait for Anaconda to settle before evaluation
+  Resolves: rhbz#1265552
+- Make the changes overview scrollable and smaller
+  Related: rhbz#1263582
+- Make the list of profiles scrollable
+  Resolves: rhbz#1263582
+- Do not try to create a single file multiple times
+  Related: rhbz#1263315
+- Avoid crashes on extraction errors
+  Resolves: rhbz#1263315
+- Disable GPG checks when installing content to the system
+  Resolves: rhbz#1263216
+- Allow fixing root password in graphical installations
+  Resolves: rhbz#1265116
+- Enforce the minimal root password length
+  Resolves: rhbz#1238281
+- Just report misconfiguration instead of crashing in text mode
+  Resolves: rhbz#1263207
+- Do not verify SSL if inst.noverifyssl was given
+  Resolves: rhbz#1263257
+- Also catch data_fetch.DataFetchError when trying to get content
+  Resolves: rhbz#1263239
+- Use new method signature with payload class
+  Related: rhbz#1288636
 
 * Wed Sep 16 2015 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-8
 - Do not remove the root password behind user's back

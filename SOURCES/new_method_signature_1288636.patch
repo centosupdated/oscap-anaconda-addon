@@ -1,0 +1,37 @@
+From 377eec1071b6a9e50973ba61fc1b0f5e23ec043d Mon Sep 17 00:00:00 2001
+From: Jiri Konecny <jkonecny@redhat.com>
+Date: Mon, 25 Apr 2016 16:06:27 +0200
+Subject: [PATCH 01/13] Use new method signature with payload class (#1288636)
+
+You can now use payload class in setup() and execute() methods.
+
+Related: rhbz#1288636
+---
+ org_fedora_oscap/ks/oscap.py | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/org_fedora_oscap/ks/oscap.py b/org_fedora_oscap/ks/oscap.py
+index df92018..38ea5cc 100644
+--- a/org_fedora_oscap/ks/oscap.py
++++ b/org_fedora_oscap/ks/oscap.py
+@@ -388,7 +388,7 @@ class OSCAPdata(AddonData):
+         for rule in rules.splitlines():
+             self.rule_data.new_rule(rule)
+ 
+-    def setup(self, storage, ksdata, instclass):
++    def setup(self, storage, ksdata, instclass, payload):
+         """
+         The setup method that should make changes to the runtime environment
+         according to the data stored in this object.
+@@ -480,7 +480,7 @@ class OSCAPdata(AddonData):
+             if pkg not in ksdata.packages.packageList:
+                 ksdata.packages.packageList.append(pkg)
+ 
+-    def execute(self, storage, ksdata, instclass, users):
++    def execute(self, storage, ksdata, instclass, users, payload):
+         """
+         The execute method that should make changes to the installed system. It
+         is called only once in the post-install setup phase.
+-- 
+2.5.5
+
