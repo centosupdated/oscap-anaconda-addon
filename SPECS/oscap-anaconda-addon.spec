@@ -14,7 +14,7 @@ URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
 # git clone https://github.com/OpenSCAP/oscap-anaconda-addon.git
 Source0:        %{name}-%{version}.tar.gz
 
-Patch0:         change_ssg_paths.patch
+Patch0:         oscap-anaconda-centos-paths.patch
 Patch1:         word_wrap_profile_desc_1236644.patch
 Patch2:         newline_after_addon_section_1238267.patch
 Patch3:         no_profile_handling_1235750.patch
@@ -143,6 +143,9 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README
 
 %changelog
+* Wed Nov 16 2016 Jim Perrin <jperrin@centos.org> - 0.7-12
+- debranding and path patch modification
+
 * Tue Sep 13 2016 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-12
 - Properly handle tailoring files for datastreams
   Resolves: rhbz#1364929
