@@ -1,6 +1,6 @@
 Name:           oscap-anaconda-addon
 Version:        0.7
-Release:        12%{?dist}
+Release:        15%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -14,7 +14,7 @@ URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
 # git clone https://github.com/OpenSCAP/oscap-anaconda-addon.git
 Source0:        %{name}-%{version}.tar.gz
 
-Patch0:         oscap-anaconda-centos-paths.patch
+Patch0:         change_ssg_paths.patch
 Patch1:         word_wrap_profile_desc_1236644.patch
 Patch2:         newline_after_addon_section_1238267.patch
 Patch3:         no_profile_handling_1235750.patch
@@ -60,6 +60,9 @@ Patch42:        seen_property_fix_1357603.patch
 Patch43:        not_fail_on_invalid_profiles_1365130.patch
 Patch44:        stderr_not_fatal_1360765.patch
 Patch45:        datastream_tailoring_1364929.patch
+Patch46:        long_delay_1379479.patch
+Patch47:        warning_messages_starting_1437106.patch
+Patch48:        update_translations_1383181.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -67,8 +70,8 @@ BuildRequires:	python2-devel
 #BuildRequires:  python-mock
 #BuildRequires:  python-nose
 #BuildRequires:  python-cpio
-#BuildRequires:  anaconda >= 21.35
-Requires:       anaconda >= 21.35
+BuildRequires:  anaconda-core >= 21.48.22.99
+Requires:       anaconda-core >= 21.48.22.99
 Requires:       openscap openscap-utils openscap-python
 Requires:       python-cpio
 Requires:       scap-security-guide
@@ -126,6 +129,9 @@ content.
 %patch43 -p1
 %patch44 -p1
 %patch45 -p1
+%patch46 -p1
+%patch47 -p1
+%patch48 -p1
 
 %build
 
@@ -143,8 +149,18 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README
 
 %changelog
-* Wed Nov 16 2016 Jim Perrin <jperrin@centos.org> - 0.7-12
-- debranding and path patch modification
+* Tue May 30 2017 Watson Sato <wsato@redhat.com> - 0.7-15
+- Add japanese translation
+- Update other translations
+  Resolves: rhbz#1383181
+
+* Thu Apr 20 2017 Raphael Sanchez Prudencio <rsprudencio@redhat.com> - 0.7-14
+- Fixed gtk warning messages when anaconda is starting.
+  Resolves: rhbz#1437106
+
+* Tue Mar 28 2017 Martin Preisler <mpreisle@redhat.com> - 0.7-13
+- Avoid long delay before a GeoIP related timeout in case internet is not available
+  Resolves: rhbz#1379479
 
 * Tue Sep 13 2016 Vratislav Podzimek <vpodzime@redhat.com> - 0.7-12
 - Properly handle tailoring files for datastreams
