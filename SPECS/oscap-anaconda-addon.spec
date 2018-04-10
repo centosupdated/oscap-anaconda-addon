@@ -1,6 +1,9 @@
+# Patch0 applies correctly but with mismatch and we dont't want backup file
+%global _default_patch_flags --no-backup-if-mismatch
+
 Name:           oscap-anaconda-addon
-Version:        0.7
-Release:        15%{?dist}
+Version:        0.8
+Release:        4%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -14,55 +17,13 @@ URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
 # git clone https://github.com/OpenSCAP/oscap-anaconda-addon.git
 Source0:        %{name}-%{version}.tar.gz
 
-Patch0:         change_ssg_paths.patch
-Patch1:         word_wrap_profile_desc_1236644.patch
-Patch2:         newline_after_addon_section_1238267.patch
-Patch3:         no_profile_handling_1235750.patch
-Patch4:         use_openscap_scanner_1240249.patch
-Patch5:         default_profile_desc_1238080.patch
-Patch6:         network_issues_handling_1236657.patch
-Patch7:         unsup_url_handling_1232631.patch
-Patch8:         ssg_ks_output_1240285.patch
-Patch9:         tui_fetch_and_process_1240625.patch
-Patch10:        download_issues_react_1240710.patch
-Patch11:        integrity_check_fail_react_1240710.patch
-Patch12:        no_profile_no_ks_section_1241395.patch
-Patch13:        cpio_entries_paths_1241064.patch
-Patch14:        gui_actions_main_thread_1240967.patch
-Patch15:        better_error_handling_1241064.patch
-Patch16:        gtk_thread_issues_1240967.patch
-Patch17:        invalid_profile_id_1247677.patch
-Patch18:        clear_errors_1247677.patch
-Patch19:        ssg_usage_ks_or_gui_switch_1249937.patch
-Patch20:        early_ds_validation_1247654.patch
-Patch21:        ds_xccdf_id_selection_1249951.patch
-Patch22:        oscap-anaconda-addon/ds_xccdf_id_refresh_1240946.patch
-Patch23:        help_file_name_1254884.patch
-Patch24:        oscap_info_continue_1255075.patch
-Patch25:        ds_xccdf_ids_hide_1254876.patch
-Patch26:        no_profile_no_data_dir_1254973.patch
-Patch27:        short_root_pw_1263254.patch
-Patch28:        new_method_signature_1288636.patch
-Patch29:        catch_fetch_error_1263239.patch
-Patch30:        noverifyssl_1263257.patch
-Patch31:        just_report_text_mode_1263207.patch
-Patch32:        enforce_rootpw_1238281.patch
-Patch33:        rootpw_fix_gui_1265116.patch
-Patch34:        disable_yum_gpg_1263216.patch
-Patch35:        no_crash_extract_error_1263315.patch
-Patch36:        only_create_file_once_1263315.patch
-Patch37:        scrollable_profiles_view_1263582.patch
-Patch38:        changes_view_scrollable_1263582.patch
-Patch39:        anaconda_settle_1265552.patch
-Patch40:        use_system_category_1269211.patch
-Patch41:        clear_error_info_1349446.patch
-Patch42:        seen_property_fix_1357603.patch
-Patch43:        not_fail_on_invalid_profiles_1365130.patch
-Patch44:        stderr_not_fatal_1360765.patch
-Patch45:        datastream_tailoring_1364929.patch
-Patch46:        long_delay_1379479.patch
-Patch47:        warning_messages_starting_1437106.patch
-Patch48:        update_translations_1383181.patch
+Patch0:         datastream_tailoring_1364929.patch
+Patch1:         add_translations.patch
+Patch2:         update_potfile.patch
+Patch3:         update_translations_1481190.patch
+Patch4:         load_rhel_ds_1520358.patch
+Patch5:         return_empty_string_1520276.patch
+Patch6:         define_translation_domain_1540302.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -83,55 +44,13 @@ content.
 
 %prep
 %setup -q -n %{name}-%{version}
-%patch0
+%patch0 -p1
 %patch1 -p1
 %patch2 -p1
 %patch3 -p1
 %patch4 -p1
 %patch5 -p1
 %patch6 -p1
-%patch7 -p1
-%patch8 -p1
-%patch9 -p1
-%patch10 -p1
-%patch11 -p1
-%patch12 -p1
-%patch13 -p1
-%patch14 -p1
-%patch15 -p1
-%patch16 -p1
-%patch17 -p1
-%patch18 -p1
-%patch19 -p1
-%patch20 -p1
-%patch21 -p1
-%patch22 -p1
-%patch23 -p1
-%patch24 -p1
-%patch25 -p1
-%patch26 -p1
-%patch27 -p1
-%patch28 -p1
-%patch29 -p1
-%patch30 -p1
-%patch31 -p1
-%patch32 -p1
-%patch33 -p1
-%patch34 -p1
-%patch35 -p1
-%patch36 -p1
-%patch37 -p1
-%patch38 -p1
-%patch39 -p1
-%patch40 -p1
-%patch41 -p1
-%patch42 -p1
-%patch43 -p1
-%patch44 -p1
-%patch45 -p1
-%patch46 -p1
-%patch47 -p1
-%patch48 -p1
 
 %build
 
@@ -146,9 +65,28 @@ make install DESTDIR=%{buildroot}
 %files -f %{name}.lang
 %{_datadir}/anaconda/addons/org_fedora_oscap
 
-%doc COPYING ChangeLog README
+%doc COPYING ChangeLog README.md
 
 %changelog
+* Tue Feb 06 2018 Watson Yuuma Sato <wsato@redhat.com> - 0.8-4
+- Define translation domain of oscap-anaconda-addon
+  Resolves: rhbz#1540302
+
+* Tue Dec 12 2017 Watson Yuuma Sato <wsato@redhat.com> - 0.8-3
+- Return empty string when there is no tailoring file
+  Resolves: rhbz#1520276
+
+* Mon Dec 11 2017 Watson Sato <wsato@redhat.com> - 0.8-2
+- Add japanese translation
+- Update other translations
+  Resolves: rhbz#1481190
+- Fix selection of RHEL datastream
+  Resolves: rhbz#1520358
+
+* Mon Nov 27 2017 Watson Sato <wsato@redhat.com> - 0.8-1
+- Rebase to the upstream version 0.8
+  Related: rhbz#1472419
+
 * Tue May 30 2017 Watson Sato <wsato@redhat.com> - 0.7-15
 - Add japanese translation
 - Update other translations
