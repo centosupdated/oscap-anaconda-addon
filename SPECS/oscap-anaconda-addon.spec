@@ -2,12 +2,12 @@
 %global _default_patch_flags --no-backup-if-mismatch
 
 Name:           oscap-anaconda-addon
-Version:        0.8
-Release:        4%{?dist}
+Version:        0.9
+Release:        2%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
-URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
+URL:            https://www.open-scap.org/tools/oscap-anaconda-addon/
 
 # This is a Red Hat maintained package which is specific to
 # our distribution.
@@ -18,12 +18,7 @@ URL:            https://git.fedorahosted.org/cgit/oscap-anaconda-addon.git
 Source0:        %{name}-%{version}.tar.gz
 
 Patch0:         datastream_tailoring_1364929.patch
-Patch1:         add_translations.patch
-Patch2:         update_potfile.patch
-Patch3:         update_translations_1481190.patch
-Patch4:         load_rhel_ds_1520358.patch
-Patch5:         return_empty_string_1520276.patch
-Patch6:         define_translation_domain_1540302.patch
+Patch1:         update_japanese_translation_1569449.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -46,11 +41,6 @@ content.
 %setup -q -n %{name}-%{version}
 %patch0 -p1
 %patch1 -p1
-%patch2 -p1
-%patch3 -p1
-%patch4 -p1
-%patch5 -p1
-%patch6 -p1
 
 %build
 
@@ -68,6 +58,16 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Mon Aug 20 2018 Watson Yuuma Sato <wsato@redhat.com> - 0.9-2
+- Add Japanese translation
+
+* Mon Jun 11 2018 Watson Yuuma Sato <wsato@redhat.com> - 0.9-1
+- Rebase to the upstream version 0.9
+- Drop patch that fixed selection of RHEL Alternate Architecture datastream
+  Resolves: rhbz#1564903
+- Update project URL
+  Resolves: rhbz#1502379
+
 * Tue Feb 06 2018 Watson Yuuma Sato <wsato@redhat.com> - 0.8-4
 - Define translation domain of oscap-anaconda-addon
   Resolves: rhbz#1540302
