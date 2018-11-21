@@ -19,7 +19,7 @@ Source0:        %{name}-%{version}.tar.gz
 
 Patch0:         datastream_tailoring_1364929.patch
 Patch1:         update_japanese_translation_1569449.patch
-
+Patch999:       centos-branding.patch
 BuildArch:      noarch
 BuildRequires:  gettext
 BuildRequires:	python2-devel
@@ -41,6 +41,7 @@ content.
 %setup -q -n %{name}-%{version}
 %patch0 -p1
 %patch1 -p1
+%patch999 -p1
 
 %build
 
@@ -58,6 +59,9 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Wed Nov 21 2018 Johnny Hughes <johnny@centos.org> - 0.9-2
+-  Manual CentOS Debranding
+
 * Mon Aug 20 2018 Watson Yuuma Sato <wsato@redhat.com> - 0.9-2
 - Add Japanese translation
 
