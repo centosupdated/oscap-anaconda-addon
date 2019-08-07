@@ -20,6 +20,7 @@ Source0:        %{name}-%{version}.tar.gz
 Patch0:         datastream_tailoring_1364929.patch
 Patch1:         update_japanese_translation_1569449.patch
 Patch2:         translation_summary_screen_1543318.patch
+Patch999:       centos-branding.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -43,6 +44,7 @@ content.
 %patch0 -p1
 %patch1 -p1
 %patch2 -p1
+%patch999 -p1
 
 %build
 
