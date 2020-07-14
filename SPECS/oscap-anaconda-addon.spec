@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.1.1
-Release:        1%{?dist}
+Release:        3%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -18,15 +18,18 @@ URL:            https://github.com/OpenSCAP/oscap-anaconda-addon
 Source0:        %{name}-%{version}.tar.gz
 
 # Let the Patch1 be reserved for translations patches
-# Patch1: 	lang.patch
+Patch1: 	lang.patch
+Patch2: 	oaa-1.2_warn-xorg.patch
+Patch3: 	oaa-1.2_warn-nfs-utils.patch
+Patch4: 	oaa-1.2_lang-streamline.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
 BuildRequires:	python3-devel
 BuildRequires:  python3-pycurl
 BuildRequires:  openscap openscap-utils openscap-python3
-BuildRequires:  anaconda-core >= 32
-Requires:       anaconda-core >= 32
+BuildRequires:  anaconda-core >= 33
+Requires:       anaconda-core >= 33
 Requires:       python3-cpio
 Requires:       python3-pycurl
 Requires:       python3-kickstart
@@ -41,9 +44,13 @@ content.
 %prep
 %setup -q -n %{name}-%{version}
 
+%patch2 -p1
+%patch3 -p1
+%patch4 -p1
+
 # As patches may translates the strings that are updated by later patches,
 # Patch1 needs to be aplied last.
-# %patch1 -p1
+%patch1 -p1
 # NOTE CONCERNING TRANSLATION PATCHES
 # When preparing translation patches, don't consider that some languages are unsupported -
 # we aim to include all applicable translation texts to the appropriate patch.
@@ -65,7 +72,15 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
-* Tue Jun 02 2020 Matěj Týč <matyc@redhat.com> - 1.1.1
+* Fri Jun 26 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-3
+- Updated translations: RHBZ#1820557
+
+* Mon Jun 22 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-2
+- Fixed issues addressing combination of profiles and GUI-based software selections: RHBZ#1843932, RHBZ#1787156
+- Improved handling of languages, capitalization: RHBZ#1696278
+- Updated translations: RHBZ#1820557
+
+* Tue Jun 02 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-1
 - Rebase to upstream 1.1.1
 - This OAA is compatible with the RHEL 8.3 Anaconda: RHBZ#1696278
 - The UX has been improved: RHBZ#1781790
