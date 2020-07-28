@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.1.1
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -22,6 +22,7 @@ Patch1: 	lang.patch
 Patch2: 	oaa-1.2_warn-xorg.patch
 Patch3: 	oaa-1.2_warn-nfs-utils.patch
 Patch4: 	oaa-1.2_lang-streamline.patch
+Patch5: 	oaa-1.2_spoke-window_PR122.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -47,6 +48,7 @@ content.
 %patch2 -p1
 %patch3 -p1
 %patch4 -p1
+%patch5 -p1
 
 # As patches may translates the strings that are updated by later patches,
 # Patch1 needs to be aplied last.
@@ -72,6 +74,9 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Thu Jul 09 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-4
+- Fixed spoke window text: RHBZ#1855041
+
 * Fri Jun 26 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-3
 - Updated translations: RHBZ#1820557
 
