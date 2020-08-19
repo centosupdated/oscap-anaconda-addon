@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.1.1
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -23,6 +23,7 @@ Patch2: 	oaa-1.2_warn-xorg.patch
 Patch3: 	oaa-1.2_warn-nfs-utils.patch
 Patch4: 	oaa-1.2_lang-streamline.patch
 Patch5: 	oaa-1.2_spoke-window_PR122.patch
+Patch6: 	oaa-1.2-unicode_issues_PR124.patch
 
 BuildArch:      noarch
 BuildRequires:  gettext
@@ -49,6 +50,7 @@ content.
 %patch3 -p1
 %patch4 -p1
 %patch5 -p1
+%patch6 -p1
 
 # As patches may translates the strings that are updated by later patches,
 # Patch1 needs to be aplied last.
@@ -74,6 +76,9 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Tue Aug 18 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-5
+- Fixed issues with encountering filenames with weird encoding during scans - rhbz#1867960
+
 * Thu Jul 09 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-4
 - Fixed spoke window text: RHBZ#1855041
 
