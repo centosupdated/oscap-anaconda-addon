@@ -1,7 +1,7 @@
 Binary files a/po/ca.mo and b/po/ca.mo differ
 diff -U3 -N -r a/po/ca.po b/po/ca.po
 --- a/po/ca.po	2020-06-02 14:20:56.000000000 +0200
-+++ b/po/ca.po	2020-07-09 17:56:19.312126484 +0200
++++ b/po/ca.po	2021-02-15 11:32:20.362504514 +0100
 @@ -4,14 +4,13 @@
  #
  # Translators:
@@ -315,14 +315,14 @@ diff -U3 -N -r a/po/ca.po b/po/ca.po
 Binary files a/po/cs.mo and b/po/cs.mo differ
 diff -U3 -N -r a/po/cs.po b/po/cs.po
 --- a/po/cs.po	2020-06-02 14:21:01.000000000 +0200
-+++ b/po/cs.po	2020-07-09 17:56:19.313126507 +0200
-@@ -5,14 +5,16 @@
++++ b/po/cs.po	2021-02-15 11:32:20.362504514 +0100
+@@ -5,23 +5,26 @@
  # Translators:
  # vpodzime <vpodzime@redhat.com>, 2014-2015
  # Zdenek <chmelarz@gmail.com>, 2016. #zanata
 +# Zdenek <chmelarz@gmail.com>, 2017. #zanata
  # Daniel Rusek <mail@asciiwolf.com>, 2018. #zanata
-+# Matěj Týč <matyc@redhat.com>, 2020. #zanata
++# Matěj Týč <matyc@redhat.com>, 2020. #zanata, 2021.
  msgid ""
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -330,22 +330,26 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
 -"POT-Creation-Date: 2020-06-01 14:12+0200\n"
 -"PO-Revision-Date: 2018-10-23 10:58+0000\n"
 -"Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
+-"Language-Team: Czech (http://www.transifex.com/projects/p/oscap-anaconda-addon/language/cs/)\n"
 +"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2020-06-22 05:42-0400\n"
++"PO-Revision-Date: 2021-02-10 21:09+0000\n"
 +"Last-Translator: Matěj Týč <matyc@redhat.com>\n"
- "Language-Team: Czech (http://www.transifex.com/projects/p/oscap-anaconda-addon/language/cs/)\n"
++"Language-Team: Czech <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel8-branch/cs/>\n"
  "Language: cs\n"
  "MIME-Version: 1.0\n"
-@@ -21,7 +23,7 @@
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
  "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
- "X-Generator: Zanata 4.6.2\n"
+-"X-Generator: Zanata 4.6.2\n"
++"X-Generator: Weblate 4.4.2\n"
  
 -#: ../org_fedora_oscap/rule_handling.py:400
 +#: ../org_fedora_oscap/rule_handling.py:409
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
-@@ -33,24 +35,24 @@
+@@ -33,24 +36,24 @@
  "bezpečnostním profilem"
  
  #. template for the message
@@ -374,7 +378,7 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
  #, python-format
  msgid ""
  "root password is too short, a longer one with at least %d characters is "
-@@ -59,58 +61,68 @@
+@@ -59,58 +62,68 @@
  "heslo uživatele root je příliš krátké, je vyžadováno delší heslo s nejméně "
  "%d znaky"
  
@@ -389,14 +393,14 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
 -#: ../org_fedora_oscap/rule_handling.py:661
 -#: ../org_fedora_oscap/rule_handling.py:676
 +#: ../org_fedora_oscap/rule_handling.py:685
-+#, fuzzy, python-brace-format
++#, python-brace-format
 +msgid ""
 +"package '{package}' has been added to the list of excluded packages, but it "
 +"can't be removed from the current software selection without breaking the "
 +"installation."
 +msgstr ""
-+"balík '{package}' byl přidán do seznamu vyloučených balíků, ale nelze jej "
-+"odebrat ze zvoleného výběru softwaru zvoleného pro intsalaci."
++"balík '{package}' byl přidán do seznamu vyřazených balíků, ale výběr "
++"softwaru zvoleného k intsalaci se bez něho neobejde."
 +
 +#: ../org_fedora_oscap/rule_handling.py:692
 +#: ../org_fedora_oscap/rule_handling.py:707
@@ -459,7 +463,7 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
-@@ -138,40 +150,40 @@
+@@ -138,40 +151,40 @@
  
  #. title of the spoke (will be displayed on the hub)
  #: ../org_fedora_oscap/gui/spokes/oscap.py:198
@@ -511,7 +515,7 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
-@@ -179,63 +191,63 @@
+@@ -179,63 +192,63 @@
  "Během získávání dat se vyskytla chyba sítě. Zkontrolujte prosím, že je síť "
  "nastavena a funkční."
  
@@ -588,7 +592,7 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
  msgid "Fetching content..."
  msgstr "Načítám data..."
  
-@@ -283,11 +295,6 @@
+@@ -283,11 +296,6 @@
  msgid "_Use SCAP Security Guide"
  msgstr "_Použít SCAP Security Guide"
  
@@ -603,7 +607,7 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
 Binary files a/po/de.mo and b/po/de.mo differ
 diff -U3 -N -r a/po/de.po b/po/de.po
 --- a/po/de.po	2020-06-02 14:21:10.000000000 +0200
-+++ b/po/de.po	2020-07-09 17:56:19.313126507 +0200
++++ b/po/de.po	2021-02-15 11:32:20.362504514 +0100
 @@ -1,11 +1,10 @@
 -# Ludek Janda <ljanda@redhat.com>, 2018. #zanata
  # Ludek Janda <ljanda@redhat.com>, 2019. #zanata
@@ -915,7 +919,7 @@ diff -U3 -N -r a/po/de.po b/po/de.po
 Binary files a/po/es.mo and b/po/es.mo differ
 diff -U3 -N -r a/po/es.po b/po/es.po
 --- a/po/es.po	2020-06-02 14:21:45.000000000 +0200
-+++ b/po/es.po	2020-07-09 17:56:19.313126507 +0200
++++ b/po/es.po	2021-02-15 11:32:20.362504514 +0100
 @@ -5,14 +5,15 @@
  # Translators:
  # Gerardo Rosales <grosale86@gmail.com>, 2014
@@ -1218,7 +1222,7 @@ diff -U3 -N -r a/po/es.po b/po/es.po
 Binary files a/po/fr.mo and b/po/fr.mo differ
 diff -U3 -N -r a/po/fr.po b/po/fr.po
 --- a/po/fr.po	2020-06-02 14:21:08.000000000 +0200
-+++ b/po/fr.po	2020-07-09 17:56:19.313126507 +0200
++++ b/po/fr.po	2021-02-15 11:32:20.362504514 +0100
 @@ -5,16 +5,16 @@
  # Translators:
  # dominique bribanick <chepioq@gmail.com>, 2014
@@ -1540,7 +1544,7 @@ diff -U3 -N -r a/po/fr.po b/po/fr.po
 Binary files a/po/hu.mo and b/po/hu.mo differ
 diff -U3 -N -r a/po/hu.po b/po/hu.po
 --- a/po/hu.po	2020-06-02 14:21:14.000000000 +0200
-+++ b/po/hu.po	2020-07-09 17:56:19.313126507 +0200
++++ b/po/hu.po	2021-02-15 11:32:20.362504514 +0100
 @@ -4,13 +4,16 @@
  #
  # Translators:
@@ -1886,31 +1890,39 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
 Binary files a/po/it.mo and b/po/it.mo differ
 diff -U3 -N -r a/po/it.po b/po/it.po
 --- a/po/it.po	2020-06-02 14:21:18.000000000 +0200
-+++ b/po/it.po	2020-07-09 17:56:19.313126507 +0200
-@@ -1,11 +1,10 @@
++++ b/po/it.po	2021-02-15 11:32:20.362504514 +0100
+@@ -1,21 +1,22 @@
 -# Ludek Janda <ljanda@redhat.com>, 2018. #zanata
  # Ludek Janda <ljanda@redhat.com>, 2019. #zanata
++# Silvio Berger <silvio.berger@protonmail.com>, 2020.
  msgid ""
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
 -"POT-Creation-Date: 2020-06-01 14:12+0200\n"
 -"PO-Revision-Date: 2019-02-12 02:17+0000\n"
+-"Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
+-"Language-Team: \n"
 +"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2019-08-30 10:54-0400\n"
- "Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
- "Language-Team: \n"
++"PO-Revision-Date: 2020-11-19 21:35+0000\n"
++"Last-Translator: Silvio Berger <silvio.berger@protonmail.com>\n"
++"Language-Team: Italian <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel8-branch/it/>\n"
  "Language: it\n"
-@@ -15,7 +14,7 @@
- "Plural-Forms: nplurals=2; plural=(n != 1);\n"
- "X-Generator: Zanata 4.6.2\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 4.6.2\n"
++"Plural-Forms: nplurals=2; plural=n != 1;\n"
++"X-Generator: Weblate 4.3.2\n"
  
 -#: ../org_fedora_oscap/rule_handling.py:400
 +#: ../org_fedora_oscap/rule_handling.py:409
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
-@@ -27,7 +26,7 @@
+@@ -27,7 +28,7 @@
  "avvenire con un profilo di sicurezza"
  
  #. template for the message
@@ -1919,7 +1931,7 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  #, python-format
  msgid ""
  "mount option '%(mount_option)s' added for the mount point %(mount_point)s"
-@@ -36,20 +35,20 @@
+@@ -36,20 +37,20 @@
  "%(mount_point)s"
  
  #. root password was not set
@@ -1943,7 +1955,7 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  #, python-format
  msgid ""
  "root password is too short, a longer one with at least %d characters is "
-@@ -58,36 +57,44 @@
+@@ -58,36 +59,44 @@
  "la password di root è troppo breve, più lunga con almeno %d i caratteri sono"
  " obbligatori"
  
@@ -1998,7 +2010,7 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be added to the "
-@@ -96,24 +103,24 @@
+@@ -96,24 +105,24 @@
  "servizio '%s'è stato aggiunto all'elenco dei servizi da aggiungere al "
  "firewall"
  
@@ -2029,14 +2041,14 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
-@@ -143,41 +150,41 @@
+@@ -143,41 +152,41 @@
  
  #. title of the spoke (will be displayed on the hub)
  #: ../org_fedora_oscap/gui/spokes/oscap.py:198
 -msgid "_SECURITY POLICY"
 -msgstr "_POLITICA DI SICUREZZA"
 +msgid "_Security Policy"
-+msgstr "_Politica di Sicurezza"
++msgstr "_Policy di Sicurezza"
  
  #. the first status provided
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:221
@@ -2082,7 +2094,7 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
-@@ -185,20 +192,20 @@
+@@ -185,20 +194,20 @@
  "Errore di rete rilevato durante il recupero dei dati. Si prega di verificare"
  " che la rete sia configurata e funzionante."
  
@@ -2106,7 +2118,7 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  #, python-format
  msgid ""
  "Profile with ID '%s' not defined in the content. Select a different profile,"
-@@ -207,50 +214,50 @@
+@@ -207,50 +216,50 @@
  "Profilo con ID '%s'non definito nel contenuto. Seleziona un profilo diverso,"
  " per favore"
  
@@ -2167,7 +2179,7 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  msgid "Fetching content..."
  msgstr "Recupero del contenuto ..."
  
-@@ -298,11 +305,6 @@
+@@ -298,11 +307,6 @@
  msgid "_Use SCAP Security Guide"
  msgstr "_Usare Guida alla sicurezza di SCAP"
  
@@ -2182,12 +2194,13 @@ diff -U3 -N -r a/po/it.po b/po/it.po
 Binary files a/po/ja.mo and b/po/ja.mo differ
 diff -U3 -N -r a/po/ja.po b/po/ja.po
 --- a/po/ja.po	2020-06-02 14:21:19.000000000 +0200
-+++ b/po/ja.po	2020-07-09 17:56:19.313126507 +0200
-@@ -1,13 +1,13 @@
++++ b/po/ja.po	2021-02-15 11:32:20.362504514 +0100
+@@ -1,22 +1,24 @@
 -# Ooyama Yosiyuki <qqke6wd9k@apricot.ocn.ne.jp>, 2015. #zanata
 +# Ludek Janda <ljanda@redhat.com>, 2017. #zanata
  # Ludek Janda <ljanda@redhat.com>, 2018. #zanata
  # Ludek Janda <ljanda@redhat.com>, 2020. #zanata
++# Sundeep Anand <suanand@redhat.com>, 2021.
  msgid ""
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -2195,22 +2208,27 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
 -"POT-Creation-Date: 2020-06-01 14:12+0200\n"
 -"PO-Revision-Date: 2020-03-10 01:40+0000\n"
 -"Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
+-"Language-Team: Japanese\n"
 +"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2020-06-26 04:25-0400\n"
-+"Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
- "Language-Team: Japanese\n"
++"PO-Revision-Date: 2021-02-12 10:40+0000\n"
++"Last-Translator: Sundeep Anand <suanand@redhat.com>\n"
++"Language-Team: Japanese <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel8-branch/ja/>\n"
  "Language: ja\n"
  "MIME-Version: 1.0\n"
-@@ -16,7 +16,7 @@
- "Plural-Forms: nplurals=1; plural=0\n"
- "X-Generator: Zanata 4.6.2\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=1; plural=0\n"
+-"X-Generator: Zanata 4.6.2\n"
++"Plural-Forms: nplurals=1; plural=0;\n"
++"X-Generator: Weblate 4.4.2\n"
  
 -#: ../org_fedora_oscap/rule_handling.py:400
 +#: ../org_fedora_oscap/rule_handling.py:409
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
-@@ -27,82 +27,92 @@
+@@ -27,82 +29,92 @@
  "は、別のパーティションもしくは論理ボリューム上になければなりません。また、セキュリティープロファイルがインストールされる前にパーティションレイアウトに作成されなければなりません"
  
  #. template for the message
@@ -2325,7 +2343,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
-@@ -130,101 +140,101 @@
+@@ -130,101 +142,101 @@
  
  #. title of the spoke (will be displayed on the hub)
  #: ../org_fedora_oscap/gui/spokes/oscap.py:198
@@ -2409,7 +2427,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:904
  msgid " or enter data stream content or archive URL below:"
 -msgstr "または、以下にデータストリームコンテンツもしくはアーカイブの URL を入力します。"
-+msgstr "または、以下にデータストリームコンテンツもしくはアーカイブの URL を入力します:"
++msgstr " または、以下にデータストリームコンテンツもしくはアーカイブの URL を入力します:"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:903
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:908 tmp/oscap.glade.h:12
@@ -2453,7 +2471,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  msgid "Fetching content..."
  msgstr "コンテンツの取得中..."
  
-@@ -266,17 +276,12 @@
+@@ -266,17 +278,12 @@
  
  #: tmp/oscap.glade.h:10
  msgid "Changes that were done or need to be done:"
@@ -2475,7 +2493,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
 Binary files a/po/ko.mo and b/po/ko.mo differ
 diff -U3 -N -r a/po/ko.po b/po/ko.po
 --- a/po/ko.po	2020-06-02 14:21:23.000000000 +0200
-+++ b/po/ko.po	2020-07-09 17:56:19.313126507 +0200
++++ b/po/ko.po	2021-02-15 11:32:20.362504514 +0100
 @@ -1,10 +1,11 @@
  # Ludek Janda <ljanda@redhat.com>, 2018. #zanata
 +# Ludek Janda <ljanda@redhat.com>, 2020. #zanata
@@ -2805,295 +2823,15 @@ diff -U3 -N -r a/po/ko.po b/po/ko.po
  #: tmp/oscap.glade.h:13
  msgid "_Fetch"
  msgstr "가져오기(_F)"
-diff -U3 -N -r a/po/lt.po b/po/lt.po
---- a/po/lt.po	1970-01-01 01:00:00.000000000 +0100
-+++ b/po/lt.po	2020-07-09 17:56:19.313126507 +0200
-@@ -0,0 +1,276 @@
-+# Watson Yuuma Sato <wsato@redhat.com>, 2017. #zanata
-+msgid ""
-+msgstr ""
-+"Project-Id-Version: PACKAGE VERSION\n"
-+"Report-Msgid-Bugs-To: \n"
-+"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2017-11-23 10:16-0500\n"
-+"Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
-+"Language-Team: Lithuanian\n"
-+"Language: lt\n"
-+"MIME-Version: 1.0\n"
-+"Content-Type: text/plain; charset=UTF-8\n"
-+"Content-Transfer-Encoding: 8bit\n"
-+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
-+"X-Generator: Zanata 4.6.2\n"
-+
-+#: ../org_fedora_oscap/rule_handling.py:409
-+#, python-brace-format
-+msgid ""
-+"{0} must be on a separate partition or logical volume and has to be created "
-+"in the partitioning layout before installation can occur with a security "
-+"profile"
-+msgstr ""
-+
-+#. template for the message
-+#: ../org_fedora_oscap/rule_handling.py:420
-+#, python-format
-+msgid ""
-+"mount option '%(mount_option)s' added for the mount point %(mount_point)s"
-+msgstr ""
-+
-+#. root password was not set
-+#: ../org_fedora_oscap/rule_handling.py:529
-+#, python-format
-+msgid "make sure to create password with minimal length of %d characters"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:536
-+msgid "cannot check root password length (password is crypted)"
-+msgstr ""
-+
-+#. too short
-+#: ../org_fedora_oscap/rule_handling.py:542
-+#, python-format
-+msgid ""
-+"root password is too short, a longer one with at least %d characters is "
-+"required"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:660
-+#: ../org_fedora_oscap/rule_handling.py:675
-+#, python-format
-+msgid "package '%s' has been added to the list of to be installed packages"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:685
-+#, python-brace-format
-+msgid ""
-+"package '{package}' has been added to the list of excluded packages, but it "
-+"can't be removed from the current software selection without breaking the "
-+"installation."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:692
-+#: ../org_fedora_oscap/rule_handling.py:707
-+#, python-format
-+msgid "package '%s' has been added to the list of excluded packages"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:808
-+msgid "Kdump will be disabled on startup"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:810
-+msgid "Kdump will be enabled on startup"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:963
-+msgid "Firewall will be disabled on startup"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:970
-+msgid "Firewall will be enabled on startup"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:978
-+#: ../org_fedora_oscap/rule_handling.py:1017
-+#, python-format
-+msgid ""
-+"service '%s' has been added to the list of services to be added to the "
-+"firewall"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:985
-+#: ../org_fedora_oscap/rule_handling.py:1030
-+#, python-format
-+msgid ""
-+"port '%s' has been added to the list of ports to be added to the firewall"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:992
-+#: ../org_fedora_oscap/rule_handling.py:1043
-+#, python-format
-+msgid ""
-+"trust '%s' has been added to the list of trusts to be added to the firewall"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/rule_handling.py:1055
-+#: ../org_fedora_oscap/rule_handling.py:1070
-+#, python-format
-+msgid ""
-+"service '%s' has been added to the list of services to be removed from the "
-+"firewall"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/ks/oscap.py:418
-+#, python-format
-+msgid ""
-+"There was an error fetching and loading the security content:\n"
-+"%s\n"
-+"The installation should be aborted. Do you wish to continue anyway?"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/ks/oscap.py:447
-+msgid ""
-+"The integrity check of the security content failed.\n"
-+"The installation should be aborted. Do you wish to continue anyway?"
-+msgstr ""
-+
-+#. title of the spoke (will be displayed on the hub)
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:198
-+msgid "_Security Policy"
-+msgstr ""
-+
-+#. the first status provided
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:226
-+msgid "Not ready"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:374
-+msgid "Fetching content data"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:641
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1056
-+msgid "No profile selected"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:646
-+msgid "No rules for the pre-installation phase"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:798
-+msgid "Invalid content provided. Enter a different URL, please."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:806
-+msgid "Invalid or unsupported content URL, please enter a different one."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:814
-+msgid "Failed to fetch content. Enter a different URL, please."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:822
-+msgid ""
-+"Network error encountered when fetching data. Please check that network is "
-+"setup and working."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:831
-+msgid "The integrity check of the content failed. Cannot use the content."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:839
-+#, python-format
-+msgid "Failed to extract content (%s). Enter a different URL, please."
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:857
-+#, python-format
-+msgid ""
-+"Profile with ID '%s' not defined in the content. Select a different profile,"
-+" please"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:873
-+msgid "Not applying security policy"
-+msgstr ""
-+
-+#. TRANSLATORS: the other choice if SCAP Security Guide is also
-+#. available
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:904
-+msgid " or enter data stream content or archive URL below:"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:908 tmp/oscap.glade.h:12
-+msgid ""
-+"No content found. Please enter data stream content or archive URL below:"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1046
-+msgid "Error fetching and loading content"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1053
-+msgid "No content found"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1064
-+msgid "Misconfiguration detected"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1070
-+msgid "Warnings appeared"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1072
-+msgid "Everything okay"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1148
-+msgid "Invalid or unsupported URL"
-+msgstr ""
-+
-+#: ../org_fedora_oscap/gui/spokes/oscap.py:1154 tmp/oscap.glade.h:14
-+msgid "Fetching content..."
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:1
-+msgid "SECURITY POLICY"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:2
-+msgid "_Change content"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:3
-+msgid "Apply security policy:"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:4
-+msgid "Data stream:"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:5
-+msgid "Checklist:"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:6
-+msgid "Choose profile below:"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:7
-+msgid "Profile"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:8
-+msgid "Selected"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:9
-+msgid "_Select profile"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:10
-+msgid "Changes that were done or need to be done:"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:11
-+msgid "_Use SCAP Security Guide"
-+msgstr ""
-+
-+#: tmp/oscap.glade.h:13
-+msgid "_Fetch"
-+msgstr ""
 diff -U3 -N -r a/po/oscap-anaconda-addon.pot b/po/oscap-anaconda-addon.pot
 --- a/po/oscap-anaconda-addon.pot	2020-06-02 14:15:10.000000000 +0200
-+++ b/po/oscap-anaconda-addon.pot	2020-07-09 17:56:19.317126597 +0200
++++ b/po/oscap-anaconda-addon.pot	2021-02-15 11:32:20.366504523 +0100
 @@ -8,7 +8,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
 -"POT-Creation-Date: 2020-06-02 14:00+0200\n"
-+"POT-Creation-Date: 2020-07-09 17:35+0200\n"
++"POT-Creation-Date: 2020-07-09 17:31+0200\n"
  "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
  "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
  "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -3352,14 +3090,25 @@ diff -U3 -N -r a/po/oscap-anaconda-addon.pot b/po/oscap-anaconda-addon.pot
 Binary files a/po/pl.mo and b/po/pl.mo differ
 diff -U3 -N -r a/po/pl.po b/po/pl.po
 --- a/po/pl.po	2020-06-02 14:21:36.000000000 +0200
-+++ b/po/pl.po	2020-07-09 17:56:19.313126507 +0200
-@@ -18,14 +18,15 @@
++++ b/po/pl.po	2021-02-15 11:32:20.362504514 +0100
+@@ -10,32 +10,35 @@
+ # Jacek Smyda <smyda@posexperts.com.pl>, 1998
+ # Leszek Matok <lam@lac.pl>, 2004
+ # Pawel Szopinski <pawel@szopinski.co.uk>, 2004
+-# Piotr Drąg <piotrdrag@gmail.com>, 2014
++# Piotr Drąg <piotrdrag@gmail.com>, 2014, 2020.
+ # Radosław Zawartko <radzaw@radzaw.one.pl>, 2004
+ # sonyam <sonyam@tlen.pl>, 2004
+ # Stanisław Małolepszy <smalolepszy@aviary.pl>, 2006
+ # Tom Berner <tom@lodz.pl>, 2005
  # Tom Berner <tom@man.lodz.pl>, 2004
  # Wojciech Kapusta <wojciech@aviary.pl>, 2006
- # Piotr Drąg <piotrdrag@gmail.com>, 2015. #zanata
+-# Piotr Drąg <piotrdrag@gmail.com>, 2015. #zanata
 -# Piotr Drąg <piotrdrag@gmail.com>, 2016. #zanata
-+# Piotr Drąg <piotrdrag@gmail.com>, 2017. #zanata
- # Piotr Drąg <piotrdrag@gmail.com>, 2018. #zanata
+-# Piotr Drąg <piotrdrag@gmail.com>, 2018. #zanata
++# Piotr Drąg <piotrdrag@gmail.com>, 2015. #zanata, 2020.
++# Piotr Drąg <piotrdrag@gmail.com>, 2017. #zanata, 2020.
++# Piotr Drąg <piotrdrag@gmail.com>, 2018. #zanata, 2020.
 +# Piotr Drąg <piotrdrag@gmail.com>, 2020. #zanata
  msgid ""
  msgstr ""
@@ -3368,26 +3117,27 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
 -"POT-Creation-Date: 2020-06-01 14:12+0200\n"
 -"PO-Revision-Date: 2018-07-03 02:59+0000\n"
 +"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2020-06-27 05:21-0400\n"
++"PO-Revision-Date: 2020-09-07 11:29+0000\n"
  "Last-Translator: Piotr Drąg <piotrdrag@gmail.com>\n"
- "Language-Team: Polish (http://www.transifex.com/projects/p/oscap-anaconda-addon/language/pl/)\n"
+-"Language-Team: Polish (http://www.transifex.com/projects/p/oscap-anaconda-addon/language/pl/)\n"
++"Language-Team: Polish <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel8-branch/pl/>\n"
  "Language: pl\n"
-@@ -35,19 +36,19 @@
- "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
- "X-Generator: Zanata 4.6.2\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+-"X-Generator: Zanata 4.6.2\n"
++"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
++"|| n%100>=20) ? 1 : 2;\n"
++"X-Generator: Weblate 4.2.2\n"
  
 -#: ../org_fedora_oscap/rule_handling.py:400
 +#: ../org_fedora_oscap/rule_handling.py:409
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
- "in the partitioning layout before installation can occur with a security "
- "profile"
- msgstr ""
--"{0} musi być na oddzielnej partycji lub woluminie logicznym i musi być "
--"utworzone w układzie partycjonowania, zanim można przeprowadzić instalację "
-+"{0} musi być na oddzielnej partycji lub woluminie logicznym i musi być "
-+"utworzone w układzie partycjonowania, zanim można przeprowadzić instalację "
+@@ -47,7 +50,7 @@
  "za pomocą profilu bezpieczeństwa"
  
  #. template for the message
@@ -3396,7 +3146,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  #, python-format
  msgid ""
  "mount option '%(mount_option)s' added for the mount point %(mount_point)s"
-@@ -56,76 +57,87 @@
+@@ -56,17 +59,17 @@
  "%(mount_point)s"
  
  #. root password was not set
@@ -3417,10 +3167,9 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  #, python-format
  msgid ""
  "root password is too short, a longer one with at least %d characters is "
- "required"
+@@ -74,63 +77,74 @@
  msgstr ""
--"hasło roota jest za krótkie, wymagane jest dłuższe z co najmniej %d znakami"
-+"hasło roota jest za krótkie, wymagane jest dłuższe z co najmniej %d znakami"
+ "hasło roota jest za krótkie, wymagane jest dłuższe z co najmniej %d znakami"
  
 -#: ../org_fedora_oscap/rule_handling.py:637
 -#: ../org_fedora_oscap/rule_handling.py:652
@@ -3504,16 +3253,13 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
-@@ -139,7 +151,7 @@
- "%s\n"
- "The installation should be aborted. Do you wish to continue anyway?"
- msgstr ""
--"Wystąpił błąd podczas pobierania i wczytywania treści bezpieczeństwa:\n"
-+"Wystąpił błąd podczas pobierania i wczytywania treści bezpieczeństwa:\n"
- "%s\n"
- "Instalacja powinna zostać przerwana. Kontynuować mimo to?"
+ "firewall"
+-msgstr "dodano usługę „%s” do listy usług do usunięcia z zapory sieciowej"
++msgstr "dodano usługę „%s” do listy usług do usunięcia z zapory sieciowej"
  
-@@ -153,59 +165,59 @@
+ #: ../org_fedora_oscap/ks/oscap.py:418
+ #, python-format
+@@ -153,41 +167,41 @@
  
  #. title of the spoke (will be displayed on the hub)
  #: ../org_fedora_oscap/gui/spokes/oscap.py:198
@@ -3566,10 +3312,9 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
- msgstr ""
+@@ -195,17 +209,17 @@
  "Wystąpił błąd sieci podczas pobierania danych. Proszę sprawdzić, czy sieć "
--"została ustawiona i działa poprawnie."
-+"została ustawiona i działa poprawnie."
+ "została ustawiona i działa poprawnie."
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:826
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:831
@@ -3588,7 +3333,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  #, python-format
  msgid ""
  "Profile with ID '%s' not defined in the content. Select a different profile,"
-@@ -214,49 +226,49 @@
+@@ -214,55 +228,55 @@
  "W treści nie określono profilu o identyfikatorze „%s”. Proszę wybrać inny "
  "profil"
  
@@ -3617,8 +3362,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:1041
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:1046
  msgid "Error fetching and loading content"
--msgstr "Błąd podczas pobierania i wczytywania treści"
-+msgstr "Błąd podczas pobierania i wczytywania treści"
+ msgstr "Błąd podczas pobierania i wczytywania treści"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:1048
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:1053
@@ -3638,8 +3382,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:1067
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:1072
  msgid "Everything okay"
--msgstr "Wszystko jest w porządku"
-+msgstr "Wszystko jest w porządku"
+ msgstr "Wszystko jest w porządku"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:1143
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:1148
@@ -3651,7 +3394,14 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  msgid "Fetching content..."
  msgstr "Pobieranie treści…"
  
-@@ -270,7 +282,7 @@
+ #: tmp/oscap.glade.h:1
+ msgid "SECURITY POLICY"
+-msgstr "POLITYKA BEZPIECZEŃSTWA"
++msgstr "ZASADY BEZPIECZEŃSTWA"
+ 
+ #: tmp/oscap.glade.h:2
+ msgid "_Change content"
+@@ -270,7 +284,7 @@
  
  #: tmp/oscap.glade.h:3
  msgid "Apply security policy:"
@@ -3660,14 +3410,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  
  #: tmp/oscap.glade.h:4
  msgid "Data stream:"
-@@ -298,17 +310,12 @@
- 
- #: tmp/oscap.glade.h:10
- msgid "Changes that were done or need to be done:"
--msgstr "Wprowadzone zmiany i zmiany, które muszą zostać wprowadzone:"
-+msgstr "Wprowadzone zmiany i zmiany, które muszą zostać wprowadzone:"
- 
- #: tmp/oscap.glade.h:11
+@@ -304,11 +318,6 @@
  msgid "_Use SCAP Security Guide"
  msgstr "_Użycie przewodnika bezpieczeństwa SCAP"
  
@@ -3682,7 +3425,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
 Binary files a/po/pt_BR.mo and b/po/pt_BR.mo differ
 diff -U3 -N -r a/po/pt_BR.po b/po/pt_BR.po
 --- a/po/pt_BR.po	2020-06-02 14:21:38.000000000 +0200
-+++ b/po/pt_BR.po	2020-07-09 17:56:19.313126507 +0200
++++ b/po/pt_BR.po	2021-02-15 11:32:20.362504514 +0100
 @@ -4,15 +4,14 @@
  #
  # Translators:
@@ -3982,7 +3725,7 @@ diff -U3 -N -r a/po/pt_BR.po b/po/pt_BR.po
 Binary files a/po/pt.mo and b/po/pt.mo differ
 diff -U3 -N -r a/po/pt.po b/po/pt.po
 --- a/po/pt.po	2020-06-02 14:21:37.000000000 +0200
-+++ b/po/pt.po	2020-07-09 17:56:19.314126529 +0200
++++ b/po/pt.po	2021-02-15 11:32:20.362504514 +0100
 @@ -3,8 +3,8 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -4300,7 +4043,7 @@ diff -U3 -N -r a/po/pt.po b/po/pt.po
 Binary files a/po/ru.mo and b/po/ru.mo differ
 diff -U3 -N -r a/po/ru.po b/po/ru.po
 --- a/po/ru.po	2020-06-02 14:21:40.000000000 +0200
-+++ b/po/ru.po	2020-07-09 17:56:19.314126529 +0200
++++ b/po/ru.po	2021-02-15 11:32:20.362504514 +0100
 @@ -1,11 +1,10 @@
 -# Ludek Janda <ljanda@redhat.com>, 2018. #zanata
  # Ludek Janda <ljanda@redhat.com>, 2019. #zanata
@@ -4589,7 +4332,7 @@ diff -U3 -N -r a/po/ru.po b/po/ru.po
 Binary files a/po/sr.mo and b/po/sr.mo differ
 diff -U3 -N -r a/po/sr.po b/po/sr.po
 --- a/po/sr.po	2020-06-02 14:21:41.000000000 +0200
-+++ b/po/sr.po	2020-07-09 17:56:19.314126529 +0200
++++ b/po/sr.po	2021-02-15 11:32:20.362504514 +0100
 @@ -9,8 +9,8 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -4864,23 +4607,24 @@ diff -U3 -N -r a/po/sr.po b/po/sr.po
  msgstr "_Преузми"
 diff -U3 -N -r a/po/sv.po b/po/sv.po
 --- a/po/sv.po	1970-01-01 01:00:00.000000000 +0100
-+++ b/po/sv.po	2020-07-09 17:56:19.314126529 +0200
-@@ -0,0 +1,301 @@
-+# Göran Uddeborg <goeran@uddeborg.se>, 2019. #zanata
++++ b/po/sv.po	2021-02-15 11:32:20.362504514 +0100
+@@ -0,0 +1,304 @@
++# Göran Uddeborg <goeran@uddeborg.se>, 2019. #zanata, 2020.
 +msgid ""
 +msgstr ""
 +"Project-Id-Version: PACKAGE VERSION\n"
 +"Report-Msgid-Bugs-To: \n"
 +"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2019-09-21 05:31-0400\n"
++"PO-Revision-Date: 2020-09-08 14:29+0000\n"
 +"Last-Translator: Göran Uddeborg <goeran@uddeborg.se>\n"
-+"Language-Team: Swedish\n"
++"Language-Team: Swedish <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel8-branch/sv/>\n"
 +"Language: sv\n"
 +"MIME-Version: 1.0\n"
 +"Content-Type: text/plain; charset=UTF-8\n"
 +"Content-Transfer-Encoding: 8bit\n"
-+"Plural-Forms: nplurals=2; plural=(n != 1)\n"
-+"X-Generator: Zanata 4.6.2\n"
++"Plural-Forms: nplurals=2; plural=n != 1;\n"
++"X-Generator: Weblate 4.2.2\n"
 +
 +#: ../org_fedora_oscap/rule_handling.py:409
 +#, python-brace-format
@@ -4934,6 +4678,9 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +"can't be removed from the current software selection without breaking the "
 +"installation."
 +msgstr ""
++"paketet ”{package}” har lagts till till listan över uteslutna paket, men det "
++"kan inte tas bort från det aktuella programvaruvalet utan att göra sönder "
++"installationen."
 +
 +#: ../org_fedora_oscap/rule_handling.py:692
 +#: ../org_fedora_oscap/rule_handling.py:707
@@ -4982,8 +4729,8 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +msgid ""
 +"trust '%s' has been added to the list of trusts to be added to the firewall"
 +msgstr ""
-+"förtroendet ”%s”har lagts till till listan över förtoenden att läggas till i"
-+" brandväggen"
++"förtroendet ”%s” har lagts till till listan över förtoenden att läggas till "
++"i brandväggen"
 +
 +#: ../org_fedora_oscap/rule_handling.py:1055
 +#: ../org_fedora_oscap/rule_handling.py:1070
@@ -4992,7 +4739,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +"service '%s' has been added to the list of services to be removed from the "
 +"firewall"
 +msgstr ""
-+"tjänsten ”%s”har lagts till till listan över tjänster att tas bort från "
++"tjänsten ”%s” har lagts till till listan över tjänster att tas bort från "
 +"brandväggen"
 +
 +#: ../org_fedora_oscap/ks/oscap.py:418
@@ -5004,7 +4751,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +msgstr ""
 +"Ett fel uppstod när säkerhetskontexten hämtades och laddades:\n"
 +"%s\n"
-+"Installationen bör avbrytas.  Önskar du ändå fortsätta?"
++"Installationen bör avbrytas. Önskar du ändå fortsätta?"
 +
 +#: ../org_fedora_oscap/ks/oscap.py:447
 +msgid ""
@@ -5012,7 +4759,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +"The installation should be aborted. Do you wish to continue anyway?"
 +msgstr ""
 +"Integritetskontrollen av säkerhetsinnehållet misslyckades.\n"
-+"Installationen bör avbrytas.  Önskar du fortsätta ändå?"
++"Installationen bör avbrytas. Önskar du fortsätta ändå?"
 +
 +#. title of the spoke (will be displayed on the hub)
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:198
@@ -5039,7 +4786,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:798
 +msgid "Invalid content provided. Enter a different URL, please."
-+msgstr "Felaktigt innehåll tillhandahölls.  Ange en annan URL."
++msgstr "Felaktigt innehåll tillhandahölls. Ange en annan URL."
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:806
 +msgid "Invalid or unsupported content URL, please enter a different one."
@@ -5047,26 +4794,26 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:814
 +msgid "Failed to fetch content. Enter a different URL, please."
-+msgstr "Misslyckades att hämta innehåll.  Ange en annan URL."
++msgstr "Misslyckades att hämta innehåll. Ange en annan URL."
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:822
 +msgid ""
 +"Network error encountered when fetching data. Please check that network is "
 +"setup and working."
 +msgstr ""
-+"Nätverksfel uppstod när data hämtades.  Kontrollera att nätverket är uppsatt"
-+" och fungerar."
++"Nätverksfel uppstod när data hämtades. Kontrollera att nätverket är uppsatt "
++"och fungerar."
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:831
 +msgid "The integrity check of the content failed. Cannot use the content."
 +msgstr ""
-+"Integritetskontrollen av innehållet misslyckades.  Kan inte använda "
++"Integritetskontrollen av innehållet misslyckades. Kan inte använda "
 +"innehållet."
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:839
 +#, python-format
 +msgid "Failed to extract content (%s). Enter a different URL, please."
-+msgstr "Misslyckades att extrahera innehållet (%s).  Ange en annan URL."
++msgstr "Misslyckades att extrahera innehållet (%s). Ange en annan URL."
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:857
 +#, python-format
@@ -5074,7 +4821,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +"Profile with ID '%s' not defined in the content. Select a different profile,"
 +" please"
 +msgstr ""
-+"Profilen med ID ”%s” är inte definierad i innehållet.  Välj en annan profil."
++"Profilen med ID ”%s” är inte definierad i innehållet. Välj en annan profil"
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:873
 +msgid "Not applying security policy"
@@ -5084,13 +4831,12 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 +#. available
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:904
 +msgid " or enter data stream content or archive URL below:"
-+msgstr "eller ange ett dataströmsinnehåll eller en arkiv-URL nedan:"
++msgstr " eller ange ett dataströmsinnehåll eller en arkiv-URL nedan:"
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:908 tmp/oscap.glade.h:12
 +msgid ""
 +"No content found. Please enter data stream content or archive URL below:"
-+msgstr ""
-+"Inget innehåll hittat.  Ange dataströmsinnehåll eller arkiv-URL nedan:"
++msgstr "Inget innehåll hittat. Ange dataströmsinnehåll eller arkiv-URL nedan:"
 +
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:1046
 +msgid "Error fetching and loading content"
@@ -5170,11 +4916,12 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
 Binary files a/po/uk.mo and b/po/uk.mo differ
 diff -U3 -N -r a/po/uk.po b/po/uk.po
 --- a/po/uk.po	2020-06-02 14:21:52.000000000 +0200
-+++ b/po/uk.po	2020-07-09 17:56:19.314126529 +0200
-@@ -1,11 +1,11 @@
- # Yuri Chornoivan <yurchor@ukr.net>, 2015.
++++ b/po/uk.po	2021-02-15 11:32:20.362504514 +0100
+@@ -1,21 +1,23 @@
+-# Yuri Chornoivan <yurchor@ukr.net>, 2015.
 -# Yuri Chornoivan <yurchor@ukr.net>, 2018. #zanata
-+# Yuri Chornoivan <yurchor@ukr.net>, 2015. #zanata
++# Yuri Chornoivan <yurchor@ukr.net>, 2015, 2020.
++# Yuri Chornoivan <yurchor@ukr.net>, 2015. #zanata, 2020.
  msgid ""
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -5182,25 +4929,28 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
 -"POT-Creation-Date: 2020-06-01 14:12+0200\n"
 -"PO-Revision-Date: 2018-07-02 03:40+0000\n"
 +"POT-Creation-Date: 2020-07-09 17:35+0200\n"
-+"PO-Revision-Date: 2015-08-31 03:22-0400\n"
++"PO-Revision-Date: 2020-09-13 14:29+0000\n"
  "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
- "Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
++"Language-Team: Ukrainian <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel8-branch/uk/>\n"
  "Language: uk\n"
-@@ -15,19 +15,16 @@
- "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
- "X-Generator: Zanata 4.6.2\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2)\n"
+-"X-Generator: Zanata 4.6.2\n"
++"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
++"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
++"X-Generator: Weblate 4.2.2\n"
  
 -#: ../org_fedora_oscap/rule_handling.py:400
 +#: ../org_fedora_oscap/rule_handling.py:409
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
- "in the partitioning layout before installation can occur with a security "
- "profile"
- msgstr ""
--"{0} має бути окремим розділом або логічним томом, його має бути створено у "
--"компонуванні розділів до того, як стане можливим встановлення із профілем "
--"захисту"
+@@ -27,7 +29,7 @@
+ "захисту"
  
  #. template for the message
 -#: ../org_fedora_oscap/rule_handling.py:411
@@ -5208,7 +4958,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #, python-format
  msgid ""
  "mount option '%(mount_option)s' added for the mount point %(mount_point)s"
-@@ -36,86 +33,88 @@
+@@ -36,71 +38,79 @@
  "«%(mount_option)s»"
  
  #. root password was not set
@@ -5230,8 +4980,9 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  msgid ""
  "root password is too short, a longer one with at least %d characters is "
  "required"
- msgstr ""
+-msgstr ""
 -"пароль root є надто коротким, потрібен довший, принаймні із %d символів"
++msgstr "пароль root є надто коротким, потрібен довший, принаймні із %d символів"
  
 -#: ../org_fedora_oscap/rule_handling.py:637
 -#: ../org_fedora_oscap/rule_handling.py:652
@@ -5250,6 +5001,9 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
 +"can't be removed from the current software selection without breaking the "
 +"installation."
 +msgstr ""
++"пакунок «{package}» було додано до списку виключених пакунків, але його не "
++"можна вилучати з поточного вибору програмного забезпечення без того, щоб "
++"ушкодити встановлену систему."
 +
 +#: ../org_fedora_oscap/rule_handling.py:692
 +#: ../org_fedora_oscap/rule_handling.py:707
@@ -5260,26 +5014,22 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
 -#: ../org_fedora_oscap/rule_handling.py:777
 +#: ../org_fedora_oscap/rule_handling.py:808
  msgid "Kdump will be disabled on startup"
--msgstr "Kdump буде вимкнено при запуску"
-+msgstr ""
+ msgstr "Kdump буде вимкнено при запуску"
  
 -#: ../org_fedora_oscap/rule_handling.py:779
 +#: ../org_fedora_oscap/rule_handling.py:810
  msgid "Kdump will be enabled on startup"
--msgstr "Kdump буде увімкнено при запуску"
-+msgstr ""
+ msgstr "Kdump буде увімкнено при запуску"
  
 -#: ../org_fedora_oscap/rule_handling.py:932
 +#: ../org_fedora_oscap/rule_handling.py:963
  msgid "Firewall will be disabled on startup"
--msgstr "Брандмауер буде вимкнено при запуску"
-+msgstr ""
+ msgstr "Брандмауер буде вимкнено при запуску"
  
 -#: ../org_fedora_oscap/rule_handling.py:939
 +#: ../org_fedora_oscap/rule_handling.py:970
  msgid "Firewall will be enabled on startup"
--msgstr "Брандмауер буде увімкнено при запуску"
-+msgstr ""
+ msgstr "Брандмауер буде увімкнено при запуску"
  
 -#: ../org_fedora_oscap/rule_handling.py:947
 -#: ../org_fedora_oscap/rule_handling.py:986
@@ -5289,8 +5039,9 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  msgid ""
  "service '%s' has been added to the list of services to be added to the "
  "firewall"
- msgstr ""
+-msgstr ""
 -"службу «%s» було додано до списку служб, які слід додати до брандмауера"
++msgstr "службу «%s» було додано до списку служб, які слід додати до брандмауера"
  
 -#: ../org_fedora_oscap/rule_handling.py:954
 -#: ../org_fedora_oscap/rule_handling.py:999
@@ -5299,8 +5050,9 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #, python-format
  msgid ""
  "port '%s' has been added to the list of ports to be added to the firewall"
- msgstr ""
+-msgstr ""
 -"порт «%s» було додано до списку портів, які слід додати до брандмауера"
++msgstr "порт «%s» було додано до списку портів, які слід додати до брандмауера"
  
 -#: ../org_fedora_oscap/rule_handling.py:961
 -#: ../org_fedora_oscap/rule_handling.py:1012
@@ -5309,9 +5061,9 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #, python-format
  msgid ""
  "trust '%s' has been added to the list of trusts to be added to the firewall"
- msgstr ""
--"запис довіри «%s» було додано до списку записів довіри, які слід додати до "
--"брандмауера"
+@@ -108,8 +118,8 @@
+ "запис довіри «%s» було додано до списку записів довіри, які слід додати до "
+ "брандмауера"
  
 -#: ../org_fedora_oscap/rule_handling.py:1024
 -#: ../org_fedora_oscap/rule_handling.py:1039
@@ -5320,20 +5072,14 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
- "firewall"
- msgstr ""
--"службу «%s» було додано до списку служб, які слід вилучити з брандмауера"
- 
- #: ../org_fedora_oscap/ks/oscap.py:418
- #, python-format
-@@ -138,41 +137,41 @@
+@@ -138,41 +148,41 @@
  
  #. title of the spoke (will be displayed on the hub)
  #: ../org_fedora_oscap/gui/spokes/oscap.py:198
 -msgid "_SECURITY POLICY"
 -msgstr "П_РАВИЛА ЗАХИСТУ"
 +msgid "_Security Policy"
-+msgstr ""
++msgstr "П_равила безпеки"
  
  #. the first status provided
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:221
@@ -5379,7 +5125,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
-@@ -181,16 +180,16 @@
+@@ -181,16 +191,16 @@
  "ласка, перевірте, чи правильно налаштовано з’єднання, та чи є воно "
  "працездатним."
  
@@ -5399,7 +5145,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #, python-format
  msgid ""
  "Profile with ID '%s' not defined in the content. Select a different profile,"
-@@ -199,47 +198,47 @@
+@@ -199,47 +209,47 @@
  "Профіль з ідентифікатором «%s» у даних не визначено. Виберіть, будь ласка, "
  "інший профіль"
  
@@ -5457,7 +5203,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  msgid "Fetching content..."
  msgstr "Отримуємо дані…"
  
-@@ -287,11 +286,6 @@
+@@ -287,11 +297,6 @@
  msgid "_Use SCAP Security Guide"
  msgstr "Ви_користати настанови із захисту SCAP"
  
@@ -5472,7 +5218,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
 Binary files a/po/zh_CN.mo and b/po/zh_CN.mo differ
 diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
 --- a/po/zh_CN.po	2020-06-02 14:20:57.000000000 +0200
-+++ b/po/zh_CN.po	2020-07-09 17:56:19.314126529 +0200
++++ b/po/zh_CN.po	2021-02-15 11:32:20.362504514 +0100
 @@ -1,10 +1,11 @@
  # Ludek Janda <ljanda@redhat.com>, 2018. #zanata
 +# Ludek Janda <ljanda@redhat.com>, 2020. #zanata
@@ -5755,7 +5501,7 @@ diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
 Binary files a/po/zh_TW.mo and b/po/zh_TW.mo differ
 diff -U3 -N -r a/po/zh_TW.po b/po/zh_TW.po
 --- a/po/zh_TW.po	2020-06-02 14:20:58.000000000 +0200
-+++ b/po/zh_TW.po	2020-07-09 17:56:19.314126529 +0200
++++ b/po/zh_TW.po	2021-02-15 11:32:20.362504514 +0100
 @@ -1,12 +1,11 @@
 -# Ludek Janda <ljanda@redhat.com>, 2018. #zanata
  # Ludek Janda <ljanda@redhat.com>, 2019. #zanata
