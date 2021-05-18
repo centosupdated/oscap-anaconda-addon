@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.1.1
-Release:        5%{?dist}
+Release:        7%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -24,10 +24,12 @@ Patch3: 	oaa-1.2_warn-nfs-utils.patch
 Patch4: 	oaa-1.2_lang-streamline.patch
 Patch5: 	oaa-1.2_spoke-window_PR122.patch
 Patch6: 	oaa-1.2-unicode_issues_PR124.patch
+Patch7: 	oscap-anaconda-addon-1.2-new_package_groups-PR_128.patch
 
 BuildArch:      noarch
+BuildRequires:  make
 BuildRequires:  gettext
-BuildRequires:	python3-devel
+BuildRequires:  python3-devel
 BuildRequires:  python3-pycurl
 BuildRequires:  openscap openscap-utils openscap-python3
 BuildRequires:  anaconda-core >= 33
@@ -51,6 +53,7 @@ content.
 %patch4 -p1
 %patch5 -p1
 %patch6 -p1
+%patch7 -p1
 
 # As patches may translates the strings that are updated by later patches,
 # Patch1 needs to be aplied last.
@@ -76,6 +79,12 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Mon Feb 15 2021 Matej Tyc <matyc@redhat.com> - 1.1.1-7
+- Updated translations.
+
+* Wed Nov 11 11:46:56 CET 2020 Matej Tyc <matyc@redhat.com> - 1.1.1-6
+- Improved handling of conflicts between packages removed vs software wanted to be installed - rhbz#1892310
+
 * Tue Aug 18 2020 Matěj Týč <matyc@redhat.com> - 1.1.1-5
 - Fixed issues with encountering filenames with weird encoding during scans - rhbz#1867960
 
