@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.2.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -19,6 +19,7 @@ Source0:        %{name}-%{version}.tar.gz
 
 # Let the Patch1 be reserved for translations patches
 Patch1: 	lang.patch
+Patch2: 	oscap-anaconda-addon-1.2.2-content_ident-PR_167.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -45,6 +46,7 @@ content.
 # As patches may translates the strings that are updated by later patches,
 # Patch1 needs to be aplied last.
 %patch1 -p1
+%patch2 -p1
 # NOTE CONCERNING TRANSLATION PATCHES
 # When preparing translation patches, don't consider that some languages are unsupported -
 # we aim to include all applicable translation texts to the appropriate patch.
@@ -66,6 +68,10 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Tue Aug 03 2021 Matej Tyc <matyc@redhat.com> - 1.2.1-2
+- Refactor content identification
+- Resolves: rhbz#1989441
+
 * Fri Jul 30 2021 Matej Tyc <matyc@redhat.com> - 1.2.1-1
 - Rebase to the new upstream version.
 - Resolves: rhbz#1691305
