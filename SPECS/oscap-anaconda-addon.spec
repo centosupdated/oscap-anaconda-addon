@@ -10,7 +10,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        2.0.0
-Release:        4%{?dist}
+Release:        6%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -22,6 +22,10 @@ Source1:        addon-dbus-data.zip
 
 Patch1: 	lang.patch
 Patch2: 	oscap-anaconda-addon-2.0.1-various_bugfixes-PR_166.patch
+Patch3: 	oscap-anaconda-addon-2.0.1-fix_archive_handling-PR_170.patch
+Patch4: 	oscap-anaconda-addon-2.0.1-fix_no_hardening-PR_176.patch
+Patch5: 	oscap-anaconda-addon-2.0.1-fix_fingerprint-PR_177.patch
+Patch6: 	oscap-anaconda-addon-2.0.1-rhel9_tailoring_fix-PR_180.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -61,6 +65,19 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Thu Nov 25 2021 Matej Tyc <matyc@redhat.com> - 2.0.0-6
+- Fix handling of tailoring in RHEL9
+  Resolves: rhbz#1996129
+
+* Wed Nov 10 2021 Matej Tyc <matyc@redhat.com> - 2.0.0-5
+- Fix handling of content archives
+  Resolves: rhbz#1996129
+- Fix handling of content fingerprint
+  Resolves: rhbz#1993065
+- Fix crash when a previously selected hardening has been cancelled
+  Resolves: rhbz#2014108
+- Pull latest translations
+
 * Fri Aug 20 2021 Matej Tyc <matyc@redhat.com> - 2.0.0-4
 - Update translations
   Resolves: rhbz#1962112
