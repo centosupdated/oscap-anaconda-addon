@@ -10,7 +10,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        2.0.0
-Release:        6%{?dist}
+Release:        7%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -26,6 +26,7 @@ Patch3: 	oscap-anaconda-addon-2.0.1-fix_archive_handling-PR_170.patch
 Patch4: 	oscap-anaconda-addon-2.0.1-fix_no_hardening-PR_176.patch
 Patch5: 	oscap-anaconda-addon-2.0.1-fix_fingerprint-PR_177.patch
 Patch6: 	oscap-anaconda-addon-2.0.1-rhel9_tailoring_fix-PR_180.patch
+Patch7: 	oscap-anaconda-addon-1.2.2-dbus_show_integration-PR_182.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -65,6 +66,10 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Mon Dec 13 2021 Matej Tyc <matyc@redhat.com> - 2.0.0-7
+- Don't show the OSCAP spoke if the OSCAP DBus module is disabled
+  Resolves: rhbz#2018954
+
 * Thu Nov 25 2021 Matej Tyc <matyc@redhat.com> - 2.0.0-6
 - Fix handling of tailoring in RHEL9
   Resolves: rhbz#1996129
