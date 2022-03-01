@@ -1,6 +1,6 @@
 diff -U3 -N -r a/po/cs.po b/po/cs.po
 --- a/po/cs.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/cs.po	2021-11-10 10:56:44.207697106 +0100
++++ b/po/cs.po	2022-01-24 15:40:42.974286864 +0100
 @@ -13,7 +13,7 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -84,15 +84,16 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
  #: ../org_fedora_oscap/gui/spokes/oscap.py:201
 diff -U3 -N -r a/po/de.po b/po/de.po
 --- a/po/de.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/de.po	2021-11-10 10:56:44.207697106 +0100
++++ b/po/de.po	2022-01-24 15:40:42.974286864 +0100
 @@ -4,15 +4,16 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
  "POT-Creation-Date: 2021-06-21 11:51+0200\n"
 -"PO-Revision-Date: 2019-08-30 10:55-0400\n"
-+"PO-Revision-Date: 2021-07-13 13:04+0000\n"
- "Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
+-"Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
 -"Language-Team: German\n"
++"PO-Revision-Date: 2021-12-28 22:16+0000\n"
++"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
 +"Language-Team: German <https://translate.fedoraproject.org/projects/"
 +"oscap-anaconda-addon/rhel9-branch/de/>\n"
  "Language: de\n"
@@ -102,9 +103,18 @@ diff -U3 -N -r a/po/de.po b/po/de.po
 -"Plural-Forms: nplurals=2; plural=(n != 1)\n"
 -"X-Generator: Zanata 4.6.2\n"
 +"Plural-Forms: nplurals=2; plural=n != 1;\n"
-+"X-Generator: Weblate 4.7.1\n"
++"X-Generator: Weblate 4.10.1\n"
  
  #: ../org_fedora_oscap/common.py:326
+ #, python-brace-format
+@@ -30,7 +31,7 @@
+ 
+ #: ../org_fedora_oscap/data_fetch.py:117
+ msgid "Network connection needed to fetch data."
+-msgstr ""
++msgstr "Zum Abrufen der Daten ist eine Netzwerkverbindung erforderlich."
+ 
+ #: ../org_fedora_oscap/data_fetch.py:262
  #, python-brace-format
 @@ -192,7 +193,7 @@
  #. title of the spoke (will be displayed on the hub)
@@ -126,7 +136,7 @@ diff -U3 -N -r a/po/de.po b/po/de.po
  msgid "_Change content"
 diff -U3 -N -r a/po/fi.po b/po/fi.po
 --- a/po/fi.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/fi.po	2021-11-10 10:56:44.207697106 +0100
++++ b/po/fi.po	2022-01-24 15:40:42.975286864 +0100
 @@ -7,38 +7,41 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -222,7 +232,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #: ../org_fedora_oscap/gui/spokes/oscap.py:201
 diff -U3 -N -r a/po/fr.po b/po/fr.po
 --- a/po/fr.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/fr.po	2021-11-10 10:56:44.207697106 +0100
++++ b/po/fr.po	2022-01-24 15:40:42.975286864 +0100
 @@ -13,40 +13,41 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -324,7 +334,7 @@ diff -U3 -N -r a/po/fr.po b/po/fr.po
  #: ../org_fedora_oscap/gui/spokes/oscap.py:201
 diff -U3 -N -r a/po/hr.po b/po/hr.po
 --- a/po/hr.po	1970-01-01 01:00:00.000000000 +0100
-+++ b/po/hr.po	2021-11-10 10:56:44.207697106 +0100
++++ b/po/hr.po	2022-01-24 15:40:42.975286864 +0100
 @@ -0,0 +1,340 @@
 +# SOME DESCRIPTIVE TITLE.
 +# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
@@ -668,7 +678,7 @@ diff -U3 -N -r a/po/hr.po b/po/hr.po
 +msgstr "_Preuzmi"
 diff -U3 -N -r a/po/ja.po b/po/ja.po
 --- a/po/ja.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/ja.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/ja.po	2022-01-24 15:40:42.975286864 +0100
 @@ -8,38 +8,37 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -797,7 +807,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  msgid "Error fetching and loading content"
 diff -U3 -N -r a/po/ko.po b/po/ko.po
 --- a/po/ko.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/ko.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/ko.po	2022-01-24 15:40:42.975286864 +0100
 @@ -6,38 +6,37 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -889,7 +899,7 @@ diff -U3 -N -r a/po/ko.po b/po/ko.po
  #: ../org_fedora_oscap/gui/spokes/oscap.py:201
 diff -U3 -N -r a/po/oscap-anaconda-addon.pot b/po/oscap-anaconda-addon.pot
 --- a/po/oscap-anaconda-addon.pot	2021-07-02 15:52:56.000000000 +0200
-+++ b/po/oscap-anaconda-addon.pot	2021-11-10 10:56:44.225697261 +0100
++++ b/po/oscap-anaconda-addon.pot	2022-01-24 15:40:42.978286863 +0100
 @@ -8,7 +8,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -1073,7 +1083,7 @@ diff -U3 -N -r a/po/oscap-anaconda-addon.pot b/po/oscap-anaconda-addon.pot
  
 diff -U3 -N -r a/po/pl.po b/po/pl.po
 --- a/po/pl.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/pl.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/pl.po	2022-01-24 15:40:42.975286864 +0100
 @@ -26,40 +26,42 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -1170,7 +1180,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  #: ../org_fedora_oscap/gui/spokes/oscap.py:201
 diff -U3 -N -r a/po/si.po b/po/si.po
 --- a/po/si.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/si.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/si.po	2022-01-24 15:40:42.975286864 +0100
 @@ -7,13 +7,16 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -1202,7 +1212,7 @@ diff -U3 -N -r a/po/si.po b/po/si.po
  msgid "Fetching content data"
 diff -U3 -N -r a/po/sv.po b/po/sv.po
 --- a/po/sv.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/sv.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/sv.po	2022-01-24 15:40:42.975286864 +0100
 @@ -4,40 +4,40 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -1317,7 +1327,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
  msgid "Fetching content data"
 diff -U3 -N -r a/po/uk.po b/po/uk.po
 --- a/po/uk.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/uk.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/uk.po	2022-01-24 15:40:42.975286864 +0100
 @@ -5,39 +5,42 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -1414,7 +1424,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #: ../org_fedora_oscap/gui/spokes/oscap.py:201
 diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
 --- a/po/zh_CN.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/zh_CN.po	2021-11-10 10:56:44.208697114 +0100
++++ b/po/zh_CN.po	2022-01-24 15:40:42.975286864 +0100
 @@ -5,37 +5,37 @@
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
