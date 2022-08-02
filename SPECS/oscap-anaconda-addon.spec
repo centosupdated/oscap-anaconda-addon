@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.2.1
-Release:        7%{?dist}
+Release:        8%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -72,6 +72,10 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Wed Jul 20 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-8
+- Update translations
+  Resolves: rhbz#2062707
+
 * Fri Jun 10 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-7
 - Remove the firstboot remediation feature completely.
   We can't have it, while maintaining the standard UX.
