@@ -10,7 +10,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        2.0.0
-Release:        8%{?dist}
+Release:        12%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -28,6 +28,8 @@ Patch5: 	oscap-anaconda-addon-2.0.1-fix_fingerprint-PR_177.patch
 Patch6: 	oscap-anaconda-addon-2.0.1-rhel9_tailoring_fix-PR_180.patch
 Patch7: 	oscap-anaconda-addon-1.2.2-dbus_show_integration-PR_182.patch
 Patch8: 	oscap-anaconda-addon-2.1.0-unified_help-PR_192.patch
+Patch9: 	oscap-anaconda-addon-2.0.1-absent_appstream-PR_185.patch
+Patch10: 	oscap-anaconda-addon-2.0.1-fix_strings-PR_207.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -67,6 +69,25 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Fri Jun 10 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-12
+- Remove the firstboot remediation feature completely.
+  We can't have it, while maintaining the standard UX.
+  Resolves: rhbz#2065751
+
+* Wed Jun 01 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-11
+- Remove the redundant dependency on oscap-utils
+  Resolves: rhbz#2086822
+
+* Wed May 18 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-10
+- Fix strings, so they are translatable, and update translations
+  Resolves: rhbz#2081268
+
+* Mon Mar 21 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-9
+- Introduce the firstboot remediation
+  Resolves: rhbz#1999587
+- Add better error handling of installation using unsupported installation sources
+  Resolves: rhbz#2042334
+
 * Mon Jan 24 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-8
 - Introduce unified help support
   Resolves: rhbz#2043512
