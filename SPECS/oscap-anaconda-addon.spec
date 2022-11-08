@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.2.1
-Release:        5%{?dist}
+Release:        8%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -21,6 +21,7 @@ Source0:        %{name}-%{version}.tar.gz
 Patch1: 	lang.patch
 Patch2: 	oscap-anaconda-addon-1.2.2-content_ident-PR_167.patch
 Patch3: 	oscap-anaconda-addon-1.2.2-deep_archives-PR_168.patch
+Patch4: 	oscap-anaconda-addon-1.2.2-absent_appstream-PR_184.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -49,6 +50,7 @@ content.
 %patch1 -p1
 %patch2 -p1
 %patch3 -p1
+%patch4 -p1
 # NOTE CONCERNING TRANSLATION PATCHES
 # When preparing translation patches, don't consider that some languages are unsupported -
 # we aim to include all applicable translation texts to the appropriate patch.
@@ -70,6 +72,21 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Wed Jul 20 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-8
+- Update translations
+  Resolves: rhbz#2062707
+
+* Fri Jun 10 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-7
+- Remove the firstboot remediation feature completely.
+  We can't have it, while maintaining the standard UX.
+  Resolves: rhbz#2063179
+
+* Mon Mar 21 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-6
+- Introduce the firstboot remediation
+  Resolves: rhbz#1834716
+- Add better error handling of installation using unsupported installation sources
+  Resolves: rhbz#2007981
+
 * Fri Jan 21 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-5
 - Updated translations
   Resolves: rhbz#2017356
