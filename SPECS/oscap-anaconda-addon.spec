@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.2.1
-Release:        8%{?dist}
+Release:        10%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -22,6 +22,9 @@ Patch1: 	lang.patch
 Patch2: 	oscap-anaconda-addon-1.2.2-content_ident-PR_167.patch
 Patch3: 	oscap-anaconda-addon-1.2.2-deep_archives-PR_168.patch
 Patch4: 	oscap-anaconda-addon-1.2.2-absent_appstream-PR_184.patch
+Patch5: 	oscap-anaconda-addon-1.3.0-better_archive_handling-PR_220.patch
+Patch6: 	oscap-anaconda-addon-1.3.0-clicking_nocrash-PR_221.patch
+Patch7: 	oscap-anaconda-addon-1.3.0-fix_content_paths-PR_225.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -51,6 +54,9 @@ content.
 %patch2 -p1
 %patch3 -p1
 %patch4 -p1
+%patch5 -p1
+%patch6 -p1
+%patch7 -p1
 # NOTE CONCERNING TRANSLATION PATCHES
 # When preparing translation patches, don't consider that some languages are unsupported -
 # we aim to include all applicable translation texts to the appropriate patch.
@@ -72,6 +78,16 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Wed Nov 23 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-10
+- Fix regression introduced when fixing content archive input
+  Resolves: rhbz#2129008
+
+* Thu Nov 10 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-9
+- Fix problems with handling multi-datastream archives
+  Resolves: rhbz#2129008
+- Fix a crash when compulsively clicking in the GUI
+  Resolves: rhbz#2000998
+
 * Wed Jul 20 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-8
 - Update translations
   Resolves: rhbz#2062707
