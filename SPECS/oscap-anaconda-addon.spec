@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.2.1
-Release:        10%{?dist}
+Release:        11%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -25,6 +25,7 @@ Patch4: 	oscap-anaconda-addon-1.2.2-absent_appstream-PR_184.patch
 Patch5: 	oscap-anaconda-addon-1.3.0-better_archive_handling-PR_220.patch
 Patch6: 	oscap-anaconda-addon-1.3.0-clicking_nocrash-PR_221.patch
 Patch7: 	oscap-anaconda-addon-1.3.0-fix_content_paths-PR_225.patch
+Patch8: 	oscap-anaconda-addon-null-http_content_url-PR_232.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -57,6 +58,7 @@ content.
 %patch5 -p1
 %patch6 -p1
 %patch7 -p1
+%patch8 -p1
 # NOTE CONCERNING TRANSLATION PATCHES
 # When preparing translation patches, don't consider that some languages are unsupported -
 # we aim to include all applicable translation texts to the appropriate patch.
@@ -78,6 +80,10 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Mon Jan 23 2023 Matej Tyc <matyc@redhat.com> - 1.2.1-11
+- Fix a reaction to invalid content URI
+  Resolves: rhbz#2148509
+
 * Wed Nov 23 2022 Matej Tyc <matyc@redhat.com> - 1.2.1-10
 - Fix regression introduced when fixing content archive input
   Resolves: rhbz#2129008
