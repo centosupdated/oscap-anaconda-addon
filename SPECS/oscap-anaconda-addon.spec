@@ -3,7 +3,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        1.2.1
-Release:        11%{?dist}
+Release:        12%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -80,6 +80,10 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Wed Feb 08 2023 Matej Tyc <matyc@redhat.com> - 1.2.1-12
+- Update translations
+  Resolves: rhbz#2139743
+
 * Mon Jan 23 2023 Matej Tyc <matyc@redhat.com> - 1.2.1-11
 - Fix a reaction to invalid content URI
   Resolves: rhbz#2148509
