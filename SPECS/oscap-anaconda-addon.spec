@@ -10,7 +10,7 @@
 
 Name:           oscap-anaconda-addon
 Version:        2.0.0
-Release:        12%{?dist}
+Release:        16%{?dist}
 Summary:        Anaconda addon integrating OpenSCAP to the installation process
 
 License:        GPLv2+
@@ -30,6 +30,10 @@ Patch7: 	oscap-anaconda-addon-1.2.2-dbus_show_integration-PR_182.patch
 Patch8: 	oscap-anaconda-addon-2.1.0-unified_help-PR_192.patch
 Patch9: 	oscap-anaconda-addon-2.0.1-absent_appstream-PR_185.patch
 Patch10: 	oscap-anaconda-addon-2.0.1-fix_strings-PR_207.patch
+Patch11: 	oscap-anaconda-addon-2.1.0-clicking_fix-PR_223.patch
+Patch12: 	oscap-anaconda-addon-2.1.0-archive_handling-PR_224.patch
+Patch13: 	oscap-anaconda-addon-2.1.0-content_paths-PR_227.patch
+Patch14: 	oscap-anaconda-addon-null-http_only_uri-PR_233.patch
 
 BuildArch:      noarch
 BuildRequires:  make
@@ -69,6 +73,25 @@ make install DESTDIR=%{buildroot}
 %doc COPYING ChangeLog README.md
 
 %changelog
+* Wed Feb 08 2023 Matej Tyc <matyc@redhat.com> - 2.0.0-16
+- Update translations
+  Resolves: rhbz#2139667
+  Resolves: rhbz#2150877
+
+* Mon Jan 23 2023 Matej Tyc <matyc@redhat.com> - 2.0.0-15
+- Fix a reaction to invalid content URI
+  Resolves: rhbz#2148508
+
+* Fri Nov 25 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-14
+- Fix regression introduced when fixing content archive input
+  Resolves: rhbz#2129008
+
+* Fri Nov 11 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-13
+- Fix problems with handling multi-datastream archives
+  Resolves: rhbz#2129846
+- Fix a crash when compulsively clicking in the GUI
+  Resolves: rhbz#2127502
+
 * Fri Jun 10 2022 Matej Tyc <matyc@redhat.com> - 2.0.0-12
 - Remove the firstboot remediation feature completely.
   We can't have it, while maintaining the standard UX.

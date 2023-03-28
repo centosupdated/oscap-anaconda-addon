@@ -1,6 +1,6 @@
 diff -U3 -N -r a/po/ca.po b/po/ca.po
 --- a/po/ca.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/ca.po	2022-05-18 11:49:17.450848875 +0200
++++ b/po/ca.po	2023-02-08 14:41:10.534059221 +0100
 @@ -9,7 +9,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -364,7 +364,7 @@ diff -U3 -N -r a/po/ca.po b/po/ca.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/cs.po b/po/cs.po
 --- a/po/cs.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/cs.po	2022-05-18 11:49:17.450848875 +0200
++++ b/po/cs.po	2023-02-08 14:41:10.534059221 +0100
 @@ -12,11 +12,11 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -747,7 +747,7 @@ diff -U3 -N -r a/po/cs.po b/po/cs.po
  #~ "%s\n"
 diff -U3 -N -r a/po/de.po b/po/de.po
 --- a/po/de.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/de.po	2022-05-18 11:49:17.450848875 +0200
++++ b/po/de.po	2023-02-08 14:41:10.534059221 +0100
 @@ -3,23 +3,24 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -757,10 +757,10 @@ diff -U3 -N -r a/po/de.po b/po/de.po
 -"Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
 -"Language-Team: German\n"
 +"POT-Creation-Date: 2021-07-02 15:52+0200\n"
-+"PO-Revision-Date: 2021-12-28 22:16+0000\n"
++"PO-Revision-Date: 2022-12-24 15:19+0000\n"
 +"Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-+"Language-Team: German <https://translate.fedoraproject.org/projects/oscap-"
-+"anaconda-addon/rhel9-branch/de/>\n"
++"Language-Team: German <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel9-branch/de/>\n"
  "Language: de\n"
  "MIME-Version: 1.0\n"
  "Content-Type: text/plain; charset=UTF-8\n"
@@ -768,7 +768,7 @@ diff -U3 -N -r a/po/de.po b/po/de.po
 -"Plural-Forms: nplurals=2; plural=(n != 1)\n"
 -"X-Generator: Zanata 4.6.2\n"
 +"Plural-Forms: nplurals=2; plural=n != 1;\n"
-+"X-Generator: Weblate 4.10.1\n"
++"X-Generator: Weblate 4.15\n"
  
 -#: ../org_fedora_oscap/common.py:326
 +#: ../org_fedora_oscap/common.py:358
@@ -1135,9 +1135,22 @@ diff -U3 -N -r a/po/de.po b/po/de.po
  
  #: tmp/oscap.glade.h:2
  msgid "_Change content"
+@@ -327,12 +346,10 @@
+ msgstr "Wählen Sie unten ein Profil:"
+ 
+ #: tmp/oscap.glade.h:7
+-#, fuzzy
+ msgid "Profile"
+ msgstr "Profil"
+ 
+ #: tmp/oscap.glade.h:8
+-#, fuzzy
+ msgid "Selected"
+ msgstr "Ausgewählt"
+ 
 diff -U3 -N -r a/po/es.po b/po/es.po
 --- a/po/es.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/es.po	2022-05-18 11:49:17.450848875 +0200
++++ b/po/es.po	2023-02-08 14:41:10.534059221 +0100
 @@ -13,7 +13,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -1503,19 +1516,18 @@ diff -U3 -N -r a/po/es.po b/po/es.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/fi.po b/po/fi.po
 --- a/po/fi.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/fi.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/fi.po	2023-02-08 14:41:10.534059221 +0100
 @@ -6,41 +6,44 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
 -"POT-Creation-Date: 2021-06-21 11:51+0200\n"
 -"PO-Revision-Date: 2021-06-04 11:03+0000\n"
--"Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
++"POT-Creation-Date: 2021-07-02 15:52+0200\n"
++"PO-Revision-Date: 2022-11-10 17:19+0000\n"
+ "Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 -"Language-Team: Finnish <https://translate.fedoraproject.org/projects/oscap-"
 -"anaconda-addon/rhel8-branch/fi/>\n"
-+"POT-Creation-Date: 2021-07-02 15:52+0200\n"
-+"PO-Revision-Date: 2022-05-07 06:18+0000\n"
-+"Last-Translator: Jan Kuparinen <copper_fin@hotmail.com>\n"
 +"Language-Team: Finnish <https://translate.fedoraproject.org/projects/"
 +"oscap-anaconda-addon/rhel9-branch/fi/>\n"
  "Language: fi\n"
@@ -1524,7 +1536,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  "Content-Transfer-Encoding: 8bit\n"
  "Plural-Forms: nplurals=2; plural=n != 1;\n"
 -"X-Generator: Weblate 4.6.2\n"
-+"X-Generator: Weblate 4.12.1\n"
++"X-Generator: Weblate 4.14.2\n"
  
 -#: ../org_fedora_oscap/common.py:326
 +#: ../org_fedora_oscap/common.py:358
@@ -1563,7 +1575,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
-@@ -52,24 +55,24 @@
+@@ -52,24 +55,25 @@
  "turvallisuusprofiilin kanssa"
  
  #. template for the message
@@ -1572,7 +1584,9 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #, python-format
  msgid ""
  "mount option '%(mount_option)s' added for the mount point %(mount_point)s"
- msgstr "Liitoskohta '%(mount_option)s' lisätty liitoskohtaan %(mount_point)s"
+-msgstr "Liitoskohta '%(mount_option)s' lisätty liitoskohtaan %(mount_point)s"
++msgstr ""
++"Liitosvaihtoehto '%(mount_option)s' lisätty liitospisteeseen %(mount_point)s"
  
  #. root password was not set
 -#: ../org_fedora_oscap/rule_handling.py:554
@@ -1592,7 +1606,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #, python-format
  msgid ""
  "root password is too short, a longer one with at least %d characters is "
-@@ -78,13 +81,13 @@
+@@ -78,13 +82,13 @@
  "rootin salasana on liian lyhyt, tarvitaan pidempi salasana, jossa on "
  "vähintään %d merkkiä"
  
@@ -1609,7 +1623,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #, python-brace-format
  msgid ""
  "package '{package}' has been added to the list of excluded packages, but it "
-@@ -94,53 +97,53 @@
+@@ -94,53 +98,53 @@
  "paketti '{package}' on lisätty poissuljettujen pakettien luetteloon, mutta "
  "sitä ei voida poistaa nykyisestä ohjelmistovalinnasta rikkomatta asennusta."
  
@@ -1677,7 +1691,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
-@@ -148,73 +151,78 @@
+@@ -148,73 +152,78 @@
  msgstr ""
  "palvelu '%s' on lisätty palomuurista poistettavien palvelujen luetteloon"
  
@@ -1712,14 +1726,14 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  msgid "There was an unexpected problem with the supplied content."
 -msgstr ""
 +msgstr "Toimitetun sisällön kohdalla oli odottamaton ongelma."
++
++#: ../org_fedora_oscap/service/installation.py:56
++msgid "The installation should be aborted."
++msgstr "Asennus pitäisi keskeyttää."
  
 -#: ../org_fedora_oscap/ks/oscap.py:462
 -#, fuzzy
 -#| msgid "Misconfiguration detected"
-+#: ../org_fedora_oscap/service/installation.py:56
-+msgid "The installation should be aborted."
-+msgstr "Asennus pitäisi keskeyttää."
-+
 +#: ../org_fedora_oscap/service/installation.py:148
  msgid "Wrong configuration detected!"
 -msgstr "Virheellinen määritys havaittu"
@@ -1790,7 +1804,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
-@@ -222,16 +230,16 @@
+@@ -222,16 +231,16 @@
  "Verkkovirhe kohdattu tietoja noudettaessa. Tarkista, että verkko on "
  "määritetty ja toimii."
  
@@ -1810,7 +1824,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #, python-format
  msgid ""
  "Profile with ID '%s' not defined in the content. Select a different profile, "
-@@ -240,52 +248,52 @@
+@@ -240,52 +249,52 @@
  "Profiilia, jonka tunnus on '%s', ei ole määritelty sisällössä. Valitse "
  "toinen profiili"
  
@@ -1877,7 +1891,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  
  #: tmp/oscap.glade.h:2
  msgid "_Change content"
-@@ -331,6 +339,9 @@
+@@ -331,6 +340,9 @@
  msgid "_Fetch"
  msgstr "_Nouda"
  
@@ -1889,7 +1903,7 @@ diff -U3 -N -r a/po/fi.po b/po/fi.po
  #~ "%s\n"
 diff -U3 -N -r a/po/fr.po b/po/fr.po
 --- a/po/fr.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/fr.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/fr.po	2023-02-08 14:41:10.534059221 +0100
 @@ -12,43 +12,44 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -2297,7 +2311,7 @@ diff -U3 -N -r a/po/fr.po b/po/fr.po
  #~ "%s\n"
 diff -U3 -N -r a/po/hr.po b/po/hr.po
 --- a/po/hr.po	1970-01-01 01:00:00.000000000 +0100
-+++ b/po/hr.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/hr.po	2023-02-08 14:41:10.534059221 +0100
 @@ -0,0 +1,342 @@
 +# SOME DESCRIPTIVE TITLE.
 +# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
@@ -2643,19 +2657,29 @@ diff -U3 -N -r a/po/hr.po b/po/hr.po
 +msgstr "_Preuzmi"
 diff -U3 -N -r a/po/hu.po b/po/hu.po
 --- a/po/hu.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/hu.po	2022-05-18 11:49:17.451932208 +0200
-@@ -11,7 +11,7 @@
++++ b/po/hu.po	2023-02-08 14:41:10.534059221 +0100
+@@ -11,24 +11,24 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
 -"POT-Creation-Date: 2021-06-21 11:51+0200\n"
+-"PO-Revision-Date: 2020-03-29 01:40-0400\n"
+-"Last-Translator: Teknős Ferenc <teknos.ferenc@gmail.com>\n"
+-"Language-Team: Hungarian (http://www.transifex.com/projects/p/oscap-anaconda-"
+-"addon/language/hu/)\n"
 +"POT-Creation-Date: 2021-07-02 15:52+0200\n"
- "PO-Revision-Date: 2020-03-29 01:40-0400\n"
- "Last-Translator: Teknős Ferenc <teknos.ferenc@gmail.com>\n"
- "Language-Team: Hungarian (http://www.transifex.com/projects/p/oscap-anaconda-"
-@@ -23,12 +23,12 @@
- "Plural-Forms: nplurals=2; plural=(n != 1);\n"
- "X-Generator: Zanata 4.6.2\n"
++"PO-Revision-Date: 2022-09-25 07:19+0000\n"
++"Last-Translator: Hoppár Zoltán <hopparz@gmail.com>\n"
++"Language-Team: Hungarian <https://translate.fedoraproject.org/projects/"
++"oscap-anaconda-addon/rhel9-branch/hu/>\n"
+ "Language: hu\n"
+ "MIME-Version: 1.0\n"
+ "Content-Type: text/plain; charset=UTF-8\n"
+ "Content-Transfer-Encoding: 8bit\n"
+-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+-"X-Generator: Zanata 4.6.2\n"
++"Plural-Forms: nplurals=2; plural=n != 1;\n"
++"X-Generator: Weblate 4.14.1\n"
  
 -#: ../org_fedora_oscap/common.py:326
 +#: ../org_fedora_oscap/common.py:358
@@ -2724,7 +2748,7 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  #, python-brace-format
  msgid ""
  "package '{package}' has been added to the list of excluded packages, but it "
-@@ -100,30 +100,30 @@
+@@ -100,47 +100,47 @@
  "installation."
  msgstr ""
  
@@ -2763,8 +2787,10 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be added to the "
-@@ -132,15 +132,15 @@
- "szolgáltatás \"%s\" lett hozzáadva a tűzfalhoz hozzáadandó szolgáltatások "
+ "firewall"
+ msgstr ""
+-"szolgáltatás \"%s\" lett hozzáadva a tűzfalhoz hozzáadandó szolgáltatások "
++"\"%s\" szolgáltatás lett hozzáadva a tűzfalhoz hozzáadandó szolgáltatások "
  "listájához"
  
 -#: ../org_fedora_oscap/rule_handling.py:1010
@@ -2774,7 +2800,8 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  #, python-format
  msgid ""
  "port '%s' has been added to the list of ports to be added to the firewall"
- msgstr "port \"%s\" lett hozzáadva a tűzfalhoz hozzáadandó portok listájához"
+-msgstr "port \"%s\" lett hozzáadva a tűzfalhoz hozzáadandó portok listájához"
++msgstr "\"%s\" port lett hozzáadva a tűzfalhoz hozzáadandó portok listájához"
  
 -#: ../org_fedora_oscap/rule_handling.py:1017
 -#: ../org_fedora_oscap/rule_handling.py:1068
@@ -2811,7 +2838,7 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  #, fuzzy
  #| msgid "The integrity check of the content failed. Cannot use the content."
  msgid "The integrity check of the security content failed."
-@@ -174,60 +166,82 @@
+@@ -174,60 +166,81 @@
  "Nem sikerült a tartalom integritásának ellenőrzése. A tartalom nem "
  "használható."
  
@@ -2895,8 +2922,9 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:790
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:809
  msgid "Invalid or unsupported content URL, please enter a different one."
- msgstr ""
- "Érvénytelen vagy nem támogatott tartalom URL, kérjük, írjon be másikat."
+-msgstr ""
+-"Érvénytelen vagy nem támogatott tartalom URL, kérjük, írjon be másikat."
++msgstr "Érvénytelen vagy nem támogatott URL tartalom, kérjük, írjon be másikat."
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:798
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:817
@@ -2908,7 +2936,7 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
-@@ -235,18 +249,18 @@
+@@ -235,18 +248,18 @@
  "Hálózati hiba történt az adatok lekérésekor. Ellenőrizze, hogy a hálózat "
  "beállítása és működése megfelelő."
  
@@ -2930,7 +2958,7 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  #, python-format
  msgid ""
  "Profile with ID '%s' not defined in the content. Select a different profile, "
-@@ -255,53 +269,57 @@
+@@ -255,53 +268,57 @@
  "A (z) \"%s\" azonosítójú profil nem szerepel a tartalomban. Kérem válasszon "
  "másik profilt"
  
@@ -3002,7 +3030,7 @@ diff -U3 -N -r a/po/hu.po b/po/hu.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/it.po b/po/it.po
 --- a/po/it.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/it.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/it.po	2023-02-08 14:41:10.535059228 +0100
 @@ -4,7 +4,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -3367,8 +3395,8 @@ diff -U3 -N -r a/po/it.po b/po/it.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/ja.po b/po/ja.po
 --- a/po/ja.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/ja.po	2022-05-18 11:49:17.451932208 +0200
-@@ -7,41 +7,42 @@
++++ b/po/ja.po	2023-02-08 14:41:10.535059228 +0100
+@@ -7,293 +7,288 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
  "Report-Msgid-Bugs-To: \n"
@@ -3378,8 +3406,8 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
 -"Language-Team: Japanese <https://translate.fedoraproject.org/projects/oscap-"
 -"anaconda-addon/rhel8-branch/ja/>\n"
 +"POT-Creation-Date: 2021-07-02 15:52+0200\n"
-+"PO-Revision-Date: 2022-05-07 06:18+0000\n"
-+"Last-Translator: Transtats <suanand@redhat.com>\n"
++"PO-Revision-Date: 2022-11-02 07:19+0000\n"
++"Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
 +"Language-Team: Japanese <https://translate.fedoraproject.org/projects/"
 +"oscap-anaconda-addon/rhel9-branch/ja/>\n"
  "Language: ja\n"
@@ -3388,7 +3416,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  "Content-Transfer-Encoding: 8bit\n"
  "Plural-Forms: nplurals=1; plural=0;\n"
 -"X-Generator: Weblate 4.5.3\n"
-+"X-Generator: Weblate 4.12.1\n"
++"X-Generator: Weblate 4.14.1\n"
  
 -#: ../org_fedora_oscap/common.py:326
 +#: ../org_fedora_oscap/common.py:358
@@ -3405,9 +3433,8 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  msgid ""
  "Integrity check of the content failed - {hash_obj.name} hash didn't match"
 -msgstr "コンテンツの整合性チェックに失敗しました。コンテンツを使用できません。"
-+msgstr ""
-+"コンテンツの整合性チェックに失敗しました。{hash_obj.name} ハッシュが一致しま"
-+"せんでした"
++msgstr "コンテンツの整合性チェックに失敗しました。{hash_obj.name} "
++"ハッシュが一致しませんでした"
  
  #: ../org_fedora_oscap/data_fetch.py:117
  msgid "Network connection needed to fetch data."
@@ -3426,8 +3453,15 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-brace-format
  msgid ""
  "{0} must be on a separate partition or logical volume and has to be created "
-@@ -53,7 +54,7 @@
- "トに作成されなければなりません"
+ "in the partitioning layout before installation can occur with a security "
+ "profile"
+ msgstr ""
+-"{0} は、別のパーティションもしくは論理ボリューム上になければなりません。ま"
+-"た、セキュリティープロファイルがインストールされる前にパーティションレイアウ"
+-"トに作成されなければなりません"
++"{0} は、別のパーティションもしくは論理ボリューム上になければなりません。また"
++"、セキュリティープロファイルがインストールされる前にパーティションレイアウト"
++"に作成されなければなりません"
  
  #. template for the message
 -#: ../org_fedora_oscap/rule_handling.py:445
@@ -3435,8 +3469,11 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-format
  msgid ""
  "mount option '%(mount_option)s' added for the mount point %(mount_point)s"
-@@ -62,30 +63,30 @@
- "追加されました"
+-msgstr ""
+-"マウントオプション '%(mount_option)s' が、マウントポイント %(mount_point)s に"
+-"追加されました"
++msgstr "マウントオプション '%(mount_option)s' が、マウントポイント %(mount_point)s "
++"に追加されました"
  
  #. root password was not set
 -#: ../org_fedora_oscap/rule_handling.py:554
@@ -3472,9 +3509,13 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-brace-format
  msgid ""
  "package '{package}' has been added to the list of excluded packages, but it "
-@@ -95,30 +96,30 @@
- "パッケージ ' {package}' が除外パッケージのリストに追加されましたが、インス"
- "トールを中断せずに現在のソフトウェアの選択から削除することはできません。"
+ "can't be removed from the current software selection without breaking the "
+ "installation."
+ msgstr ""
+-"パッケージ ' {package}' が除外パッケージのリストに追加されましたが、インス"
+-"トールを中断せずに現在のソフトウェアの選択から削除することはできません。"
++"パッケージ ' {package}' が除外パッケージのリストに追加されましたが、インスト"
++"ールを中断せずに現在のソフトウェアの選択から削除することはできません。"
  
 -#: ../org_fedora_oscap/rule_handling.py:717
 -#: ../org_fedora_oscap/rule_handling.py:732
@@ -3511,9 +3552,10 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be added to the "
-@@ -126,23 +127,23 @@
- msgstr ""
- "サービス '%s' が、ファイアウォールに追加予定のサービス一覧に追加されました"
+ "firewall"
+-msgstr ""
+-"サービス '%s' が、ファイアウォールに追加予定のサービス一覧に追加されました"
++msgstr "サービス '%s' が、ファイアウォールに追加予定のサービス一覧に追加されました"
  
 -#: ../org_fedora_oscap/rule_handling.py:1010
 -#: ../org_fedora_oscap/rule_handling.py:1055
@@ -3531,8 +3573,9 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-format
  msgid ""
  "trust '%s' has been added to the list of trusts to be added to the firewall"
- msgstr ""
- "トラスト '%s' が、ファイアウォールに追加予定のトラスト一覧に追加されました"
+-msgstr ""
+-"トラスト '%s' が、ファイアウォールに追加予定のトラスト一覧に追加されました"
++msgstr "トラスト '%s' が、ファイアウォールに追加予定のトラスト一覧に追加されました"
  
 -#: ../org_fedora_oscap/rule_handling.py:1080
 -#: ../org_fedora_oscap/rule_handling.py:1095
@@ -3541,9 +3584,10 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-format
  msgid ""
  "service '%s' has been added to the list of services to be removed from the "
-@@ -150,75 +151,79 @@
- msgstr ""
- "サービス '%s' が、ファイアウォールから削除予定のサービス一覧に追加されました"
+ "firewall"
+-msgstr ""
+-"サービス '%s' が、ファイアウォールから削除予定のサービス一覧に追加されました"
++msgstr "サービス '%s' が、ファイアウォールから削除予定のサービス一覧に追加されました"
  
 -#: ../org_fedora_oscap/ks/oscap.py:376
 -msgid "The installation should be aborted."
@@ -3576,14 +3620,14 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  msgid "There was an unexpected problem with the supplied content."
 -msgstr ""
 +msgstr "指定のコンテンツで予期しない問題が発生しました。"
-+
-+#: ../org_fedora_oscap/service/installation.py:56
-+msgid "The installation should be aborted."
-+msgstr "インストールを中止する必要があります。"
  
 -#: ../org_fedora_oscap/ks/oscap.py:462
 -#, fuzzy
 -#| msgid "Misconfiguration detected"
++#: ../org_fedora_oscap/service/installation.py:56
++msgid "The installation should be aborted."
++msgstr "インストールを中止する必要があります。"
++
 +#: ../org_fedora_oscap/service/installation.py:148
  msgid "Wrong configuration detected!"
 -msgstr "設定ミスが検出されました"
@@ -3641,9 +3685,11 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:790
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:809
  msgid "Invalid or unsupported content URL, please enter a different one."
- msgstr ""
- "コンテンツ URL が無効またはサポートされていません。別の URL を入力していませ"
- "ん。"
+-msgstr ""
+-"コンテンツ URL が無効またはサポートされていません。別の URL を入力していませ"
+-"ん。"
++msgstr "コンテンツ URL が無効またはサポートされていません。別の URL "
++"を入力していません。"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:798
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:817
@@ -3655,8 +3701,9 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  msgid ""
  "Network error encountered when fetching data. Please check that network is "
  "setup and working."
-@@ -226,16 +231,16 @@
- "データの取得時にネットワークエラーが発生しました。ネットワークが設定されてお"
+-msgstr ""
+-"データの取得時にネットワークエラーが発生しました。ネットワークが設定されてお"
++msgstr "データの取得時にネットワークエラーが発生しました。ネットワークが設定されてお"
  "り、動作していることを確認してください。"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:815
@@ -3675,9 +3722,12 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #, python-format
  msgid ""
  "Profile with ID '%s' not defined in the content. Select a different profile, "
-@@ -244,56 +249,56 @@
- "コンテンツで ID が '%s' のプロファイルが定義されていません。別のプロファイル"
- "を選択してください"
+ "please"
+-msgstr ""
+-"コンテンツで ID が '%s' のプロファイルが定義されていません。別のプロファイル"
+-"を選択してください"
++msgstr "コンテンツで ID が '%s' "
++"のプロファイルが定義されていません。別のプロファイルを選択してください"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:856
 -msgid "Not applying security policy"
@@ -3691,17 +3741,21 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:887
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:921
  msgid " or enter data stream content or archive URL below:"
- msgstr ""
- " または、以下にデータストリームコンテンツもしくはアーカイブの URL を入力しま"
- "す:"
+-msgstr ""
+-" または、以下にデータストリームコンテンツもしくはアーカイブの URL を入力しま"
+-"す:"
++msgstr " または、以下にデータストリームコンテンツもしくはアーカイブの URL "
++"を入力します:"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:891 tmp/oscap.glade.h:12
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:925 tmp/oscap.glade.h:12
  msgid ""
  "No content found. Please enter data stream content or archive URL below:"
- msgstr ""
- "コンテンツが見つかりませんでした。以下にデータストリームコンテンツもしくは"
- "アーカイブの URL を入力してください:"
+-msgstr ""
+-"コンテンツが見つかりませんでした。以下にデータストリームコンテンツもしくは"
+-"アーカイブの URL を入力してください:"
++msgstr "コンテンツが見つかりませんでした。"
++"以下にデータストリームコンテンツもしくはアーカイブの URL を入力してください:"
  
 -#: ../org_fedora_oscap/gui/spokes/oscap.py:1029
 +#: ../org_fedora_oscap/gui/spokes/oscap.py:1062
@@ -3746,7 +3800,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  
  #: tmp/oscap.glade.h:2
  msgid "_Change content"
-@@ -339,6 +344,9 @@
+@@ -339,6 +334,9 @@
  msgid "_Fetch"
  msgstr "取得(_F)"
  
@@ -3758,7 +3812,7 @@ diff -U3 -N -r a/po/ja.po b/po/ja.po
  #~ "%s\n"
 diff -U3 -N -r a/po/ko.po b/po/ko.po
 --- a/po/ko.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/ko.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/ko.po	2023-02-08 14:41:10.535059228 +0100
 @@ -5,41 +5,41 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -4144,7 +4198,7 @@ diff -U3 -N -r a/po/ko.po b/po/ko.po
  #~ "%s\n"
 diff -U3 -N -r a/po/oscap-anaconda-addon.pot b/po/oscap-anaconda-addon.pot
 --- a/po/oscap-anaconda-addon.pot	2021-07-02 15:52:56.000000000 +0200
-+++ b/po/oscap-anaconda-addon.pot	2022-05-18 11:49:17.455182208 +0200
++++ b/po/oscap-anaconda-addon.pot	2023-02-08 14:41:10.538059250 +0100
 @@ -8,7 +8,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -4328,7 +4382,7 @@ diff -U3 -N -r a/po/oscap-anaconda-addon.pot b/po/oscap-anaconda-addon.pot
  
 diff -U3 -N -r a/po/pl.po b/po/pl.po
 --- a/po/pl.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/pl.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/pl.po	2023-02-08 14:41:10.535059228 +0100
 @@ -25,43 +25,45 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -4718,7 +4772,7 @@ diff -U3 -N -r a/po/pl.po b/po/pl.po
  #~ "%s\n"
 diff -U3 -N -r a/po/pt_BR.po b/po/pt_BR.po
 --- a/po/pt_BR.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/pt_BR.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/pt_BR.po	2023-02-08 14:41:10.535059228 +0100
 @@ -11,7 +11,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -5080,7 +5134,7 @@ diff -U3 -N -r a/po/pt_BR.po b/po/pt_BR.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/pt.po b/po/pt.po
 --- a/po/pt.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/pt.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/pt.po	2023-02-08 14:41:10.535059228 +0100
 @@ -3,7 +3,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -5417,7 +5471,7 @@ diff -U3 -N -r a/po/pt.po b/po/pt.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/ru.po b/po/ru.po
 --- a/po/ru.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/ru.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/ru.po	2023-02-08 14:41:10.535059228 +0100
 @@ -3,7 +3,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -5775,7 +5829,7 @@ diff -U3 -N -r a/po/ru.po b/po/ru.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/si.po b/po/si.po
 --- a/po/si.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/si.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/si.po	2023-02-08 14:41:10.535059228 +0100
 @@ -6,21 +6,24 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -6112,7 +6166,7 @@ diff -U3 -N -r a/po/si.po b/po/si.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/sr.po b/po/sr.po
 --- a/po/sr.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/sr.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/sr.po	2023-02-08 14:41:10.535059228 +0100
 @@ -9,7 +9,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -6455,7 +6509,7 @@ diff -U3 -N -r a/po/sr.po b/po/sr.po
  #: tmp/oscap.glade.h:2
 diff -U3 -N -r a/po/sv.po b/po/sv.po
 --- a/po/sv.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/sv.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/sv.po	2023-02-08 14:41:10.535059228 +0100
 @@ -3,43 +3,43 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -6850,7 +6904,7 @@ diff -U3 -N -r a/po/sv.po b/po/sv.po
  #~ "%s\n"
 diff -U3 -N -r a/po/uk.po b/po/uk.po
 --- a/po/uk.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/uk.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/uk.po	2023-02-08 14:41:10.535059228 +0100
 @@ -4,42 +4,45 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -7241,7 +7295,7 @@ diff -U3 -N -r a/po/uk.po b/po/uk.po
  #~ "%s\n"
 diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
 --- a/po/zh_CN.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/zh_CN.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/zh_CN.po	2023-02-08 14:41:10.535059228 +0100
 @@ -4,40 +4,40 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
@@ -7251,8 +7305,8 @@ diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
 -"Last-Translator: Copied by Zanata <copied-by-zanata@zanata.org>\n"
 -"Language-Team: Chinese (Simplified)\n"
 +"POT-Creation-Date: 2021-07-02 15:52+0200\n"
-+"PO-Revision-Date: 2022-05-07 06:18+0000\n"
-+"Last-Translator: Transtats <suanand@redhat.com>\n"
++"PO-Revision-Date: 2022-11-02 07:19+0000\n"
++"Last-Translator: Ludek Janda <ljanda@redhat.com>\n"
 +"Language-Team: Chinese (Simplified) <https://translate.fedoraproject.org/"
 +"projects/oscap-anaconda-addon/rhel9-branch/zh_CN/>\n"
  "Language: zh_CN\n"
@@ -7262,7 +7316,7 @@ diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
 -"Plural-Forms: nplurals=1; plural=0\n"
 -"X-Generator: Zanata 4.6.2\n"
 +"Plural-Forms: nplurals=1; plural=0;\n"
-+"X-Generator: Weblate 4.12.1\n"
++"X-Generator: Weblate 4.14.1\n"
  
 -#: ../org_fedora_oscap/common.py:326
 +#: ../org_fedora_oscap/common.py:358
@@ -7612,6 +7666,15 @@ diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
  
  #: tmp/oscap.glade.h:3
  msgid "Apply security policy:"
+@@ -293,7 +297,7 @@
+ 
+ #: tmp/oscap.glade.h:6
+ msgid "Choose profile below:"
+-msgstr "选择档案："
++msgstr "选择下面的配置文件："
+ 
+ #: tmp/oscap.glade.h:7
+ msgid "Profile"
 @@ -305,7 +309,7 @@
  
  #: tmp/oscap.glade.h:9
@@ -7633,7 +7696,7 @@ diff -U3 -N -r a/po/zh_CN.po b/po/zh_CN.po
  #~ "%s\n"
 diff -U3 -N -r a/po/zh_TW.po b/po/zh_TW.po
 --- a/po/zh_TW.po	2021-07-02 17:17:04.000000000 +0200
-+++ b/po/zh_TW.po	2022-05-18 11:49:17.451932208 +0200
++++ b/po/zh_TW.po	2023-02-08 14:41:10.535059228 +0100
 @@ -3,7 +3,7 @@
  msgstr ""
  "Project-Id-Version: PACKAGE VERSION\n"
